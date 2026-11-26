@@ -1,7 +1,6 @@
 # Welches Item zuerst? – Streamlit-Demo
 
-<!-- TODO nach dem Deploy: direkt hierher den Live-Link setzen (Leerzeile davor und danach):
-**[→ Demo live ausprobieren](https://sebastianhanisch-item-wahl-demo.streamlit.app/)** -->
+**[→ Demo live ausprobieren](https://sebastianhanisch-item-wahl-demo.streamlit.app/)**
 
 Konzept-Demo der Reihe „Exakte Überdeckung und Dancing Links“ für die Website „Sebastian Hanisch – Operations Research und Machine Learning“. Sie setzt auf der Einstiegsdemo [algorithmus-x-demo](https://github.com/sebastian-hanisch/algorithmus-x-demo) auf und ändert an der Suche nur eine Zeile: **welches offene Item als Nächstes drankommt**. Dort ist die Wahl festgelegt (kleinste Liste, alle primären Items, bei Gleichstand die kleinste Nummer); hier ist sie der Gegenstand. Die Matrix bleibt gleich; was in ihr steht, ist die Frage von [ueberdeckung-modellieren-demo](https://github.com/sebastian-hanisch/ueberdeckung-modellieren-demo).
 
