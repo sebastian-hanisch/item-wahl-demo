@@ -1,0 +1,8292 @@
+{
+ "leiter": {
+  "q8": {
+   "fest": {
+    "knoten": 2056,
+    "gelesen": 0,
+    "loesungen": 92,
+    "abbruch": false
+   },
+   "fest+leer": {
+    "knoten": 1584,
+    "gelesen": 7654,
+    "loesungen": 92,
+    "abbruch": false
+   },
+   "fest+leer+einer": {
+    "knoten": 1338,
+    "gelesen": 7112,
+    "loesungen": 92,
+    "abbruch": false
+   },
+   "kleinste": {
+    "knoten": 1198,
+    "gelesen": 6527,
+    "loesungen": 92,
+    "abbruch": false
+   }
+  },
+  "q9": {
+   "fest": {
+    "knoten": 8393,
+    "gelesen": 0,
+    "loesungen": 352,
+    "abbruch": false
+   },
+   "fest+leer": {
+    "knoten": 6499,
+    "gelesen": 33006,
+    "loesungen": 352,
+    "abbruch": false
+   },
+   "fest+leer+einer": {
+    "knoten": 5183,
+    "gelesen": 29659,
+    "loesungen": 352,
+    "abbruch": false
+   },
+   "kleinste": {
+    "knoten": 4662,
+    "gelesen": 26741,
+    "loesungen": 352,
+    "abbruch": false
+   }
+  },
+  "q10": {
+   "fest": {
+    "knoten": 35538,
+    "gelesen": 0,
+    "loesungen": 724,
+    "abbruch": false
+   },
+   "fest+leer": {
+    "knoten": 25328,
+    "gelesen": 140740,
+    "loesungen": 724,
+    "abbruch": false
+   },
+   "fest+leer+einer": {
+    "knoten": 19488,
+    "gelesen": 123974,
+    "loesungen": 724,
+    "abbruch": false
+   },
+   "kleinste": {
+    "knoten": 16447,
+    "gelesen": 104789,
+    "loesungen": 724,
+    "abbruch": false
+   }
+  },
+  "q11": {
+   "fest": {
+    "knoten": 166925,
+    "gelesen": 0,
+    "loesungen": 2680,
+    "abbruch": false
+   },
+   "fest+leer": {
+    "knoten": 114377,
+    "gelesen": 667687,
+    "loesungen": 2680,
+    "abbruch": false
+   },
+   "fest+leer+einer": {
+    "knoten": 87170,
+    "gelesen": 585378,
+    "loesungen": 2680,
+    "abbruch": false
+   },
+   "kleinste": {
+    "knoten": 69527,
+    "gelesen": 467734,
+    "loesungen": 2680,
+    "abbruch": false
+   }
+  },
+  "q12": {
+   "fest": {
+    "knoten": 856188,
+    "gelesen": 0,
+    "loesungen": 14200,
+    "abbruch": false
+   },
+   "fest+leer": {
+    "knoten": 571178,
+    "gelesen": 3447609,
+    "loesungen": 14200,
+    "abbruch": false
+   },
+   "fest+leer+einer": {
+    "knoten": 425895,
+    "gelesen": 2978892,
+    "loesungen": 14200,
+    "abbruch": false
+   },
+   "kleinste": {
+    "knoten": 327812,
+    "gelesen": 2273784,
+    "loesungen": 14200,
+    "abbruch": false
+   }
+  },
+  "p320": {
+   "fest": {
+    "knoten": 39046,
+    "gelesen": 0,
+    "loesungen": 2,
+    "abbruch": false
+   },
+   "fest+leer": {
+    "knoten": 37304,
+    "gelesen": 369179,
+    "loesungen": 2,
+    "abbruch": false
+   },
+   "fest+leer+einer": {
+    "knoten": 36928,
+    "gelesen": 369099,
+    "loesungen": 2,
+    "abbruch": false
+   },
+   "kleinste": {
+    "knoten": 21802,
+    "gelesen": 391956,
+    "loesungen": 2,
+    "abbruch": false
+   }
+  },
+  "p415": {
+   "fest": {
+    "knoten": 834419,
+    "gelesen": 0,
+    "loesungen": 368,
+    "abbruch": false
+   },
+   "fest+leer": {
+    "knoten": 708910,
+    "gelesen": 5809805,
+    "loesungen": 368,
+    "abbruch": false
+   },
+   "fest+leer+einer": {
+    "knoten": 673437,
+    "gelesen": 5769802,
+    "loesungen": 368,
+    "abbruch": false
+   },
+   "kleinste": {
+    "knoten": 380445,
+    "gelesen": 5359207,
+    "loesungen": 368,
+    "abbruch": false
+   }
+  },
+  "p512": {
+   "fest": {
+    "knoten": 3791680,
+    "gelesen": 0,
+    "loesungen": 1010,
+    "abbruch": false
+   },
+   "fest+leer": {
+    "knoten": 2690518,
+    "gelesen": 21395346,
+    "loesungen": 1010,
+    "abbruch": false
+   },
+   "fest+leer+einer": {
+    "knoten": 2428792,
+    "gelesen": 20969109,
+    "loesungen": 1010,
+    "abbruch": false
+   },
+   "kleinste": {
+    "knoten": 871975,
+    "gelesen": 11463946,
+    "loesungen": 1010,
+    "abbruch": false
+   }
+  },
+  "p610": {
+   "fest": {
+    "knoten": 11892061,
+    "gelesen": null,
+    "loesungen": 2339,
+    "abbruch": false
+   },
+   "kleinste": {
+    "knoten": 1625066,
+    "gelesen": null,
+    "loesungen": 2339,
+    "abbruch": false
+   }
+  }
+ },
+ "sudoku": {
+  "1": {
+   "vorgaben": 24,
+   "zellen": 57,
+   "leiter": {
+    "fest": {
+     "knoten": 100000,
+     "gelesen": 0,
+     "loesungen": 0,
+     "abbruch": true
+    },
+    "fest+leer": {
+     "knoten": 22273,
+     "gelesen": 2541342,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer+einer": {
+     "knoten": 57,
+     "gelesen": 6612,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "kleinste": {
+     "knoten": 57,
+     "gelesen": 6612,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   },
+   "rollen": {
+    "EEE": {
+     "knoten": 70,
+     "gelesen": 1909,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EEA": {
+     "knoten": 57,
+     "gelesen": 6612,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAE": {
+     "knoten": 60,
+     "gelesen": 6851,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAA": {
+     "knoten": 57,
+     "gelesen": 6612,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEE": {
+     "knoten": 57,
+     "gelesen": 6612,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEA": {
+     "knoten": 57,
+     "gelesen": 6612,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAE": {
+     "knoten": 57,
+     "gelesen": 6612,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAA": {
+     "knoten": 57,
+     "gelesen": 6612,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   }
+  },
+  "2": {
+   "vorgaben": 27,
+   "zellen": 54,
+   "leiter": {
+    "fest": {
+     "knoten": 100000,
+     "gelesen": 0,
+     "loesungen": 1,
+     "abbruch": true
+    },
+    "fest+leer": {
+     "knoten": 3024,
+     "gelesen": 270375,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer+einer": {
+     "knoten": 148,
+     "gelesen": 14051,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "kleinste": {
+     "knoten": 149,
+     "gelesen": 14669,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   },
+   "rollen": {
+    "EEE": {
+     "knoten": 2167,
+     "gelesen": 61254,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EEA": {
+     "knoten": 170,
+     "gelesen": 15802,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAE": {
+     "knoten": 899,
+     "gelesen": 102663,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAA": {
+     "knoten": 149,
+     "gelesen": 14669,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEE": {
+     "knoten": 170,
+     "gelesen": 15802,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEA": {
+     "knoten": 170,
+     "gelesen": 15802,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAE": {
+     "knoten": 149,
+     "gelesen": 14669,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAA": {
+     "knoten": 149,
+     "gelesen": 14669,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   }
+  },
+  "3": {
+   "vorgaben": 24,
+   "zellen": 57,
+   "leiter": {
+    "fest": {
+     "knoten": 5088,
+     "gelesen": 0,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer": {
+     "knoten": 899,
+     "gelesen": 84031,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer+einer": {
+     "knoten": 75,
+     "gelesen": 8117,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "kleinste": {
+     "knoten": 75,
+     "gelesen": 8117,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   },
+   "rollen": {
+    "EEE": {
+     "knoten": 720,
+     "gelesen": 21281,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EEA": {
+     "knoten": 75,
+     "gelesen": 8117,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAE": {
+     "knoten": 424,
+     "gelesen": 52341,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAA": {
+     "knoten": 75,
+     "gelesen": 8117,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEE": {
+     "knoten": 75,
+     "gelesen": 8117,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEA": {
+     "knoten": 75,
+     "gelesen": 8117,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAE": {
+     "knoten": 75,
+     "gelesen": 8117,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAA": {
+     "knoten": 75,
+     "gelesen": 8117,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   }
+  },
+  "4": {
+   "vorgaben": 23,
+   "zellen": 58,
+   "leiter": {
+    "fest": {
+     "knoten": 100000,
+     "gelesen": 0,
+     "loesungen": 0,
+     "abbruch": true
+    },
+    "fest+leer": {
+     "knoten": 55001,
+     "gelesen": 4944083,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer+einer": {
+     "knoten": 137,
+     "gelesen": 17659,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "kleinste": {
+     "knoten": 86,
+     "gelesen": 10139,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   },
+   "rollen": {
+    "EEE": {
+     "knoten": 441,
+     "gelesen": 14368,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EEA": {
+     "knoten": 137,
+     "gelesen": 16155,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAE": {
+     "knoten": 375,
+     "gelesen": 48715,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAA": {
+     "knoten": 86,
+     "gelesen": 10139,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEE": {
+     "knoten": 90,
+     "gelesen": 10739,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEA": {
+     "knoten": 98,
+     "gelesen": 11734,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAE": {
+     "knoten": 86,
+     "gelesen": 10139,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAA": {
+     "knoten": 86,
+     "gelesen": 10139,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   }
+  },
+  "5": {
+   "vorgaben": 24,
+   "zellen": 57,
+   "leiter": {
+    "fest": {
+     "knoten": 82352,
+     "gelesen": 0,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer": {
+     "knoten": 2643,
+     "gelesen": 206380,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer+einer": {
+     "knoten": 74,
+     "gelesen": 8614,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "kleinste": {
+     "knoten": 73,
+     "gelesen": 8446,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   },
+   "rollen": {
+    "EEE": {
+     "knoten": 318,
+     "gelesen": 10709,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EEA": {
+     "knoten": 73,
+     "gelesen": 8446,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAE": {
+     "knoten": 128,
+     "gelesen": 17850,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAA": {
+     "knoten": 73,
+     "gelesen": 8446,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEE": {
+     "knoten": 73,
+     "gelesen": 8446,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEA": {
+     "knoten": 73,
+     "gelesen": 8446,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAE": {
+     "knoten": 73,
+     "gelesen": 8446,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAA": {
+     "knoten": 73,
+     "gelesen": 8446,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   }
+  },
+  "6": {
+   "vorgaben": 26,
+   "zellen": 55,
+   "leiter": {
+    "fest": {
+     "knoten": 16654,
+     "gelesen": 0,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer": {
+     "knoten": 1186,
+     "gelesen": 112618,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer+einer": {
+     "knoten": 55,
+     "gelesen": 6160,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "kleinste": {
+     "knoten": 55,
+     "gelesen": 6160,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   },
+   "rollen": {
+    "EEE": {
+     "knoten": 111,
+     "gelesen": 2835,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EEA": {
+     "knoten": 55,
+     "gelesen": 6160,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAE": {
+     "knoten": 100,
+     "gelesen": 10020,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAA": {
+     "knoten": 55,
+     "gelesen": 6160,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEE": {
+     "knoten": 55,
+     "gelesen": 6160,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEA": {
+     "knoten": 55,
+     "gelesen": 6160,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAE": {
+     "knoten": 55,
+     "gelesen": 6160,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAA": {
+     "knoten": 55,
+     "gelesen": 6160,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   }
+  },
+  "7": {
+   "vorgaben": 25,
+   "zellen": 56,
+   "leiter": {
+    "fest": {
+     "knoten": 3024,
+     "gelesen": 0,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer": {
+     "knoten": 917,
+     "gelesen": 80322,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer+einer": {
+     "knoten": 56,
+     "gelesen": 6384,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "kleinste": {
+     "knoten": 56,
+     "gelesen": 6384,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   },
+   "rollen": {
+    "EEE": {
+     "knoten": 305,
+     "gelesen": 8314,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EEA": {
+     "knoten": 56,
+     "gelesen": 6384,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAE": {
+     "knoten": 300,
+     "gelesen": 32313,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAA": {
+     "knoten": 56,
+     "gelesen": 6384,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEE": {
+     "knoten": 56,
+     "gelesen": 6384,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEA": {
+     "knoten": 56,
+     "gelesen": 6384,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAE": {
+     "knoten": 56,
+     "gelesen": 6384,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAA": {
+     "knoten": 56,
+     "gelesen": 6384,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   }
+  },
+  "8": {
+   "vorgaben": 22,
+   "zellen": 59,
+   "leiter": {
+    "fest": {
+     "knoten": 100000,
+     "gelesen": 0,
+     "loesungen": 1,
+     "abbruch": true
+    },
+    "fest+leer": {
+     "knoten": 7159,
+     "gelesen": 686770,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer+einer": {
+     "knoten": 62,
+     "gelesen": 7347,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "kleinste": {
+     "knoten": 62,
+     "gelesen": 7347,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   },
+   "rollen": {
+    "EEE": {
+     "knoten": 172,
+     "gelesen": 4670,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EEA": {
+     "knoten": 98,
+     "gelesen": 9903,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAE": {
+     "knoten": 83,
+     "gelesen": 10254,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAA": {
+     "knoten": 62,
+     "gelesen": 7347,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEE": {
+     "knoten": 65,
+     "gelesen": 7716,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEA": {
+     "knoten": 65,
+     "gelesen": 7716,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAE": {
+     "knoten": 62,
+     "gelesen": 7347,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAA": {
+     "knoten": 62,
+     "gelesen": 7347,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   }
+  },
+  "9": {
+   "vorgaben": 23,
+   "zellen": 58,
+   "leiter": {
+    "fest": {
+     "knoten": 100000,
+     "gelesen": 0,
+     "loesungen": 0,
+     "abbruch": true
+    },
+    "fest+leer": {
+     "knoten": 24506,
+     "gelesen": 2789380,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer+einer": {
+     "knoten": 58,
+     "gelesen": 6844,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "kleinste": {
+     "knoten": 58,
+     "gelesen": 6844,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   },
+   "rollen": {
+    "EEE": {
+     "knoten": 1195,
+     "gelesen": 46475,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EEA": {
+     "knoten": 58,
+     "gelesen": 6844,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAE": {
+     "knoten": 1036,
+     "gelesen": 160147,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAA": {
+     "knoten": 58,
+     "gelesen": 6844,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEE": {
+     "knoten": 58,
+     "gelesen": 6844,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEA": {
+     "knoten": 58,
+     "gelesen": 6844,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAE": {
+     "knoten": 58,
+     "gelesen": 6844,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAA": {
+     "knoten": 58,
+     "gelesen": 6844,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   }
+  },
+  "10": {
+   "vorgaben": 25,
+   "zellen": 56,
+   "leiter": {
+    "fest": {
+     "knoten": 100000,
+     "gelesen": 0,
+     "loesungen": 0,
+     "abbruch": true
+    },
+    "fest+leer": {
+     "knoten": 7098,
+     "gelesen": 585332,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer+einer": {
+     "knoten": 101,
+     "gelesen": 11904,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "kleinste": {
+     "knoten": 86,
+     "gelesen": 10248,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   },
+   "rollen": {
+    "EEE": {
+     "knoten": 910,
+     "gelesen": 31859,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EEA": {
+     "knoten": 117,
+     "gelesen": 13774,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAE": {
+     "knoten": 391,
+     "gelesen": 51853,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAA": {
+     "knoten": 86,
+     "gelesen": 10248,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEE": {
+     "knoten": 117,
+     "gelesen": 13774,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEA": {
+     "knoten": 117,
+     "gelesen": 13774,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAE": {
+     "knoten": 86,
+     "gelesen": 10248,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAA": {
+     "knoten": 86,
+     "gelesen": 10248,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   }
+  },
+  "11": {
+   "vorgaben": 25,
+   "zellen": 56,
+   "leiter": {
+    "fest": {
+     "knoten": 29122,
+     "gelesen": 0,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer": {
+     "knoten": 3933,
+     "gelesen": 407089,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer+einer": {
+     "knoten": 94,
+     "gelesen": 10071,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "kleinste": {
+     "knoten": 68,
+     "gelesen": 7621,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   },
+   "rollen": {
+    "EEE": {
+     "knoten": 124,
+     "gelesen": 3711,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EEA": {
+     "knoten": 68,
+     "gelesen": 7621,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAE": {
+     "knoten": 124,
+     "gelesen": 14472,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAA": {
+     "knoten": 68,
+     "gelesen": 7621,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEE": {
+     "knoten": 68,
+     "gelesen": 7621,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEA": {
+     "knoten": 68,
+     "gelesen": 7621,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAE": {
+     "knoten": 68,
+     "gelesen": 7621,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAA": {
+     "knoten": 68,
+     "gelesen": 7621,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   }
+  },
+  "12": {
+   "vorgaben": 24,
+   "zellen": 57,
+   "leiter": {
+    "fest": {
+     "knoten": 70124,
+     "gelesen": 0,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer": {
+     "knoten": 7844,
+     "gelesen": 779573,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer+einer": {
+     "knoten": 57,
+     "gelesen": 6612,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "kleinste": {
+     "knoten": 57,
+     "gelesen": 6612,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   },
+   "rollen": {
+    "EEE": {
+     "knoten": 249,
+     "gelesen": 8518,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EEA": {
+     "knoten": 57,
+     "gelesen": 6612,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAE": {
+     "knoten": 240,
+     "gelesen": 31993,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAA": {
+     "knoten": 57,
+     "gelesen": 6612,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEE": {
+     "knoten": 57,
+     "gelesen": 6612,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEA": {
+     "knoten": 57,
+     "gelesen": 6612,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAE": {
+     "knoten": 57,
+     "gelesen": 6612,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAA": {
+     "knoten": 57,
+     "gelesen": 6612,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   }
+  },
+  "13": {
+   "vorgaben": 25,
+   "zellen": 56,
+   "leiter": {
+    "fest": {
+     "knoten": 17169,
+     "gelesen": 0,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer": {
+     "knoten": 1477,
+     "gelesen": 122014,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer+einer": {
+     "knoten": 67,
+     "gelesen": 7482,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "kleinste": {
+     "knoten": 67,
+     "gelesen": 7482,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   },
+   "rollen": {
+    "EEE": {
+     "knoten": 170,
+     "gelesen": 4901,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EEA": {
+     "knoten": 68,
+     "gelesen": 7546,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAE": {
+     "knoten": 133,
+     "gelesen": 14532,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAA": {
+     "knoten": 67,
+     "gelesen": 7482,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEE": {
+     "knoten": 68,
+     "gelesen": 7546,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEA": {
+     "knoten": 68,
+     "gelesen": 7546,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAE": {
+     "knoten": 67,
+     "gelesen": 7482,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAA": {
+     "knoten": 67,
+     "gelesen": 7482,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   }
+  },
+  "14": {
+   "vorgaben": 25,
+   "zellen": 56,
+   "leiter": {
+    "fest": {
+     "knoten": 29603,
+     "gelesen": 0,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer": {
+     "knoten": 863,
+     "gelesen": 97251,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer+einer": {
+     "knoten": 147,
+     "gelesen": 21619,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "kleinste": {
+     "knoten": 159,
+     "gelesen": 20595,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   },
+   "rollen": {
+    "EEE": {
+     "knoten": 372,
+     "gelesen": 14468,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EEA": {
+     "knoten": 230,
+     "gelesen": 30702,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAE": {
+     "knoten": 265,
+     "gelesen": 41122,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAA": {
+     "knoten": 159,
+     "gelesen": 20595,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEE": {
+     "knoten": 197,
+     "gelesen": 25827,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEA": {
+     "knoten": 200,
+     "gelesen": 26379,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAE": {
+     "knoten": 159,
+     "gelesen": 20595,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAA": {
+     "knoten": 159,
+     "gelesen": 20595,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   }
+  },
+  "15": {
+   "vorgaben": 24,
+   "zellen": 57,
+   "leiter": {
+    "fest": {
+     "knoten": 100000,
+     "gelesen": 0,
+     "loesungen": 0,
+     "abbruch": true
+    },
+    "fest+leer": {
+     "knoten": 9315,
+     "gelesen": 866494,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer+einer": {
+     "knoten": 58,
+     "gelesen": 6741,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "kleinste": {
+     "knoten": 58,
+     "gelesen": 6741,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   },
+   "rollen": {
+    "EEE": {
+     "knoten": 181,
+     "gelesen": 6595,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EEA": {
+     "knoten": 63,
+     "gelesen": 7279,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAE": {
+     "knoten": 97,
+     "gelesen": 11439,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAA": {
+     "knoten": 58,
+     "gelesen": 6741,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEE": {
+     "knoten": 63,
+     "gelesen": 7279,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEA": {
+     "knoten": 63,
+     "gelesen": 7279,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAE": {
+     "knoten": 58,
+     "gelesen": 6741,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAA": {
+     "knoten": 58,
+     "gelesen": 6741,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   }
+  },
+  "16": {
+   "vorgaben": 26,
+   "zellen": 55,
+   "leiter": {
+    "fest": {
+     "knoten": 100000,
+     "gelesen": 0,
+     "loesungen": 0,
+     "abbruch": true
+    },
+    "fest+leer": {
+     "knoten": 17861,
+     "gelesen": 1463352,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer+einer": {
+     "knoten": 55,
+     "gelesen": 6160,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "kleinste": {
+     "knoten": 55,
+     "gelesen": 6160,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   },
+   "rollen": {
+    "EEE": {
+     "knoten": 410,
+     "gelesen": 15208,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EEA": {
+     "knoten": 55,
+     "gelesen": 6160,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAE": {
+     "knoten": 384,
+     "gelesen": 56127,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAA": {
+     "knoten": 55,
+     "gelesen": 6160,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEE": {
+     "knoten": 55,
+     "gelesen": 6160,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEA": {
+     "knoten": 55,
+     "gelesen": 6160,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAE": {
+     "knoten": 55,
+     "gelesen": 6160,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAA": {
+     "knoten": 55,
+     "gelesen": 6160,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   }
+  },
+  "17": {
+   "vorgaben": 23,
+   "zellen": 58,
+   "leiter": {
+    "fest": {
+     "knoten": 100000,
+     "gelesen": 0,
+     "loesungen": 0,
+     "abbruch": true
+    },
+    "fest+leer": {
+     "knoten": 28522,
+     "gelesen": 2783595,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer+einer": {
+     "knoten": 179,
+     "gelesen": 22608,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "kleinste": {
+     "knoten": 122,
+     "gelesen": 13610,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   },
+   "rollen": {
+    "EEE": {
+     "knoten": 625,
+     "gelesen": 18776,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EEA": {
+     "knoten": 138,
+     "gelesen": 14811,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAE": {
+     "knoten": 347,
+     "gelesen": 44080,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAA": {
+     "knoten": 122,
+     "gelesen": 13610,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEE": {
+     "knoten": 138,
+     "gelesen": 14811,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEA": {
+     "knoten": 138,
+     "gelesen": 14811,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAE": {
+     "knoten": 122,
+     "gelesen": 13610,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAA": {
+     "knoten": 122,
+     "gelesen": 13610,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   }
+  },
+  "18": {
+   "vorgaben": 23,
+   "zellen": 58,
+   "leiter": {
+    "fest": {
+     "knoten": 71677,
+     "gelesen": 0,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer": {
+     "knoten": 991,
+     "gelesen": 102324,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer+einer": {
+     "knoten": 58,
+     "gelesen": 6844,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "kleinste": {
+     "knoten": 58,
+     "gelesen": 6844,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   },
+   "rollen": {
+    "EEE": {
+     "knoten": 212,
+     "gelesen": 7228,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EEA": {
+     "knoten": 58,
+     "gelesen": 6844,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAE": {
+     "knoten": 185,
+     "gelesen": 25488,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAA": {
+     "knoten": 58,
+     "gelesen": 6844,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEE": {
+     "knoten": 58,
+     "gelesen": 6844,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEA": {
+     "knoten": 58,
+     "gelesen": 6844,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAE": {
+     "knoten": 58,
+     "gelesen": 6844,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAA": {
+     "knoten": 58,
+     "gelesen": 6844,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   }
+  },
+  "19": {
+   "vorgaben": 24,
+   "zellen": 57,
+   "leiter": {
+    "fest": {
+     "knoten": 100000,
+     "gelesen": 0,
+     "loesungen": 1,
+     "abbruch": true
+    },
+    "fest+leer": {
+     "knoten": 9208,
+     "gelesen": 851672,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer+einer": {
+     "knoten": 58,
+     "gelesen": 6761,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "kleinste": {
+     "knoten": 58,
+     "gelesen": 6761,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   },
+   "rollen": {
+    "EEE": {
+     "knoten": 631,
+     "gelesen": 20901,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EEA": {
+     "knoten": 66,
+     "gelesen": 7866,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAE": {
+     "knoten": 214,
+     "gelesen": 25967,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAA": {
+     "knoten": 58,
+     "gelesen": 6761,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEE": {
+     "knoten": 60,
+     "gelesen": 7164,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEA": {
+     "knoten": 62,
+     "gelesen": 7512,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAE": {
+     "knoten": 58,
+     "gelesen": 6761,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAA": {
+     "knoten": 58,
+     "gelesen": 6761,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   }
+  },
+  "20": {
+   "vorgaben": 25,
+   "zellen": 56,
+   "leiter": {
+    "fest": {
+     "knoten": 100000,
+     "gelesen": 0,
+     "loesungen": 1,
+     "abbruch": true
+    },
+    "fest+leer": {
+     "knoten": 9899,
+     "gelesen": 831115,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer+einer": {
+     "knoten": 56,
+     "gelesen": 6384,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "kleinste": {
+     "knoten": 56,
+     "gelesen": 6384,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   },
+   "rollen": {
+    "EEE": {
+     "knoten": 687,
+     "gelesen": 21675,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EEA": {
+     "knoten": 56,
+     "gelesen": 6384,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAE": {
+     "knoten": 488,
+     "gelesen": 63693,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAA": {
+     "knoten": 56,
+     "gelesen": 6384,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEE": {
+     "knoten": 56,
+     "gelesen": 6384,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEA": {
+     "knoten": 56,
+     "gelesen": 6384,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAE": {
+     "knoten": 56,
+     "gelesen": 6384,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAA": {
+     "knoten": 56,
+     "gelesen": 6384,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   }
+  },
+  "21": {
+   "vorgaben": 26,
+   "zellen": 55,
+   "leiter": {
+    "fest": {
+     "knoten": 10257,
+     "gelesen": 0,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer": {
+     "knoten": 873,
+     "gelesen": 85433,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer+einer": {
+     "knoten": 55,
+     "gelesen": 6160,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "kleinste": {
+     "knoten": 55,
+     "gelesen": 6160,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   },
+   "rollen": {
+    "EEE": {
+     "knoten": 482,
+     "gelesen": 14477,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EEA": {
+     "knoten": 55,
+     "gelesen": 6160,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAE": {
+     "knoten": 363,
+     "gelesen": 43289,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAA": {
+     "knoten": 55,
+     "gelesen": 6160,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEE": {
+     "knoten": 55,
+     "gelesen": 6160,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEA": {
+     "knoten": 55,
+     "gelesen": 6160,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAE": {
+     "knoten": 55,
+     "gelesen": 6160,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAA": {
+     "knoten": 55,
+     "gelesen": 6160,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   }
+  },
+  "22": {
+   "vorgaben": 23,
+   "zellen": 58,
+   "leiter": {
+    "fest": {
+     "knoten": 100000,
+     "gelesen": 0,
+     "loesungen": 1,
+     "abbruch": true
+    },
+    "fest+leer": {
+     "knoten": 26324,
+     "gelesen": 2266893,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer+einer": {
+     "knoten": 117,
+     "gelesen": 12205,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "kleinste": {
+     "knoten": 100,
+     "gelesen": 10375,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   },
+   "rollen": {
+    "EEE": {
+     "knoten": 1546,
+     "gelesen": 50733,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EEA": {
+     "knoten": 119,
+     "gelesen": 11304,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAE": {
+     "knoten": 723,
+     "gelesen": 90121,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAA": {
+     "knoten": 100,
+     "gelesen": 10375,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEE": {
+     "knoten": 102,
+     "gelesen": 10566,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEA": {
+     "knoten": 113,
+     "gelesen": 11182,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAE": {
+     "knoten": 100,
+     "gelesen": 10375,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAA": {
+     "knoten": 100,
+     "gelesen": 10375,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   }
+  },
+  "23": {
+   "vorgaben": 25,
+   "zellen": 56,
+   "leiter": {
+    "fest": {
+     "knoten": 6008,
+     "gelesen": 0,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer": {
+     "knoten": 576,
+     "gelesen": 47842,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer+einer": {
+     "knoten": 69,
+     "gelesen": 7328,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "kleinste": {
+     "knoten": 69,
+     "gelesen": 7328,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   },
+   "rollen": {
+    "EEE": {
+     "knoten": 877,
+     "gelesen": 23573,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EEA": {
+     "knoten": 69,
+     "gelesen": 7328,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAE": {
+     "knoten": 202,
+     "gelesen": 23476,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAA": {
+     "knoten": 69,
+     "gelesen": 7328,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEE": {
+     "knoten": 69,
+     "gelesen": 7328,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEA": {
+     "knoten": 69,
+     "gelesen": 7328,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAE": {
+     "knoten": 69,
+     "gelesen": 7328,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAA": {
+     "knoten": 69,
+     "gelesen": 7328,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   }
+  },
+  "24": {
+   "vorgaben": 23,
+   "zellen": 58,
+   "leiter": {
+    "fest": {
+     "knoten": 82952,
+     "gelesen": 0,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer": {
+     "knoten": 6747,
+     "gelesen": 640895,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer+einer": {
+     "knoten": 75,
+     "gelesen": 9297,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "kleinste": {
+     "knoten": 60,
+     "gelesen": 7118,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   },
+   "rollen": {
+    "EEE": {
+     "knoten": 295,
+     "gelesen": 8805,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EEA": {
+     "knoten": 89,
+     "gelesen": 11286,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAE": {
+     "knoten": 200,
+     "gelesen": 21509,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAA": {
+     "knoten": 60,
+     "gelesen": 7118,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEE": {
+     "knoten": 71,
+     "gelesen": 8876,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEA": {
+     "knoten": 89,
+     "gelesen": 11286,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAE": {
+     "knoten": 60,
+     "gelesen": 7118,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAA": {
+     "knoten": 60,
+     "gelesen": 7118,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   }
+  },
+  "25": {
+   "vorgaben": 27,
+   "zellen": 54,
+   "leiter": {
+    "fest": {
+     "knoten": 28085,
+     "gelesen": 0,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer": {
+     "knoten": 10540,
+     "gelesen": 1088260,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer+einer": {
+     "knoten": 54,
+     "gelesen": 5940,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "kleinste": {
+     "knoten": 54,
+     "gelesen": 5940,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   },
+   "rollen": {
+    "EEE": {
+     "knoten": 899,
+     "gelesen": 29870,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EEA": {
+     "knoten": 54,
+     "gelesen": 5940,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAE": {
+     "knoten": 829,
+     "gelesen": 110798,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAA": {
+     "knoten": 54,
+     "gelesen": 5940,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEE": {
+     "knoten": 54,
+     "gelesen": 5940,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEA": {
+     "knoten": 54,
+     "gelesen": 5940,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAE": {
+     "knoten": 54,
+     "gelesen": 5940,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAA": {
+     "knoten": 54,
+     "gelesen": 5940,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   }
+  },
+  "26": {
+   "vorgaben": 22,
+   "zellen": 59,
+   "leiter": {
+    "fest": {
+     "knoten": 100000,
+     "gelesen": 0,
+     "loesungen": 0,
+     "abbruch": true
+    },
+    "fest+leer": {
+     "knoten": 9159,
+     "gelesen": 920382,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer+einer": {
+     "knoten": 86,
+     "gelesen": 9924,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "kleinste": {
+     "knoten": 93,
+     "gelesen": 10489,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   },
+   "rollen": {
+    "EEE": {
+     "knoten": 160,
+     "gelesen": 4711,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EEA": {
+     "knoten": 112,
+     "gelesen": 11928,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAE": {
+     "knoten": 117,
+     "gelesen": 14529,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAA": {
+     "knoten": 93,
+     "gelesen": 10489,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEE": {
+     "knoten": 112,
+     "gelesen": 11928,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEA": {
+     "knoten": 112,
+     "gelesen": 11928,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAE": {
+     "knoten": 93,
+     "gelesen": 10489,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAA": {
+     "knoten": 93,
+     "gelesen": 10489,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   }
+  },
+  "27": {
+   "vorgaben": 24,
+   "zellen": 57,
+   "leiter": {
+    "fest": {
+     "knoten": 100000,
+     "gelesen": 0,
+     "loesungen": 0,
+     "abbruch": true
+    },
+    "fest+leer": {
+     "knoten": 21823,
+     "gelesen": 1945628,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer+einer": {
+     "knoten": 143,
+     "gelesen": 19105,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "kleinste": {
+     "knoten": 113,
+     "gelesen": 14189,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   },
+   "rollen": {
+    "EEE": {
+     "knoten": 565,
+     "gelesen": 20070,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EEA": {
+     "knoten": 114,
+     "gelesen": 14249,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAE": {
+     "knoten": 338,
+     "gelesen": 48445,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAA": {
+     "knoten": 113,
+     "gelesen": 14189,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEE": {
+     "knoten": 114,
+     "gelesen": 14249,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEA": {
+     "knoten": 114,
+     "gelesen": 14249,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAE": {
+     "knoten": 113,
+     "gelesen": 14189,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAA": {
+     "knoten": 113,
+     "gelesen": 14189,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   }
+  },
+  "28": {
+   "vorgaben": 24,
+   "zellen": 57,
+   "leiter": {
+    "fest": {
+     "knoten": 100000,
+     "gelesen": 0,
+     "loesungen": 1,
+     "abbruch": true
+    },
+    "fest+leer": {
+     "knoten": 4771,
+     "gelesen": 430165,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer+einer": {
+     "knoten": 283,
+     "gelesen": 43229,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "kleinste": {
+     "knoten": 84,
+     "gelesen": 11475,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   },
+   "rollen": {
+    "EEE": {
+     "knoten": 372,
+     "gelesen": 12820,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EEA": {
+     "knoten": 112,
+     "gelesen": 15837,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAE": {
+     "knoten": 244,
+     "gelesen": 33051,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAA": {
+     "knoten": 84,
+     "gelesen": 11475,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEE": {
+     "knoten": 112,
+     "gelesen": 15837,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEA": {
+     "knoten": 112,
+     "gelesen": 15837,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAE": {
+     "knoten": 84,
+     "gelesen": 11475,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAA": {
+     "knoten": 84,
+     "gelesen": 11475,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   }
+  },
+  "29": {
+   "vorgaben": 25,
+   "zellen": 56,
+   "leiter": {
+    "fest": {
+     "knoten": 7768,
+     "gelesen": 0,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer": {
+     "knoten": 884,
+     "gelesen": 89188,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer+einer": {
+     "knoten": 56,
+     "gelesen": 6384,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "kleinste": {
+     "knoten": 56,
+     "gelesen": 6384,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   },
+   "rollen": {
+    "EEE": {
+     "knoten": 136,
+     "gelesen": 3733,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EEA": {
+     "knoten": 56,
+     "gelesen": 6384,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAE": {
+     "knoten": 136,
+     "gelesen": 14842,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAA": {
+     "knoten": 56,
+     "gelesen": 6384,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEE": {
+     "knoten": 56,
+     "gelesen": 6384,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEA": {
+     "knoten": 56,
+     "gelesen": 6384,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAE": {
+     "knoten": 56,
+     "gelesen": 6384,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAA": {
+     "knoten": 56,
+     "gelesen": 6384,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   }
+  },
+  "30": {
+   "vorgaben": 24,
+   "zellen": 57,
+   "leiter": {
+    "fest": {
+     "knoten": 24547,
+     "gelesen": 0,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer": {
+     "knoten": 323,
+     "gelesen": 28174,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer+einer": {
+     "knoten": 57,
+     "gelesen": 6612,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "kleinste": {
+     "knoten": 57,
+     "gelesen": 6612,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   },
+   "rollen": {
+    "EEE": {
+     "knoten": 57,
+     "gelesen": 1653,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EEA": {
+     "knoten": 57,
+     "gelesen": 6612,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAE": {
+     "knoten": 57,
+     "gelesen": 6612,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAA": {
+     "knoten": 57,
+     "gelesen": 6612,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEE": {
+     "knoten": 57,
+     "gelesen": 6612,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEA": {
+     "knoten": 57,
+     "gelesen": 6612,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAE": {
+     "knoten": 57,
+     "gelesen": 6612,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAA": {
+     "knoten": 57,
+     "gelesen": 6612,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   }
+  },
+  "31": {
+   "vorgaben": 24,
+   "zellen": 57,
+   "leiter": {
+    "fest": {
+     "knoten": 49169,
+     "gelesen": 0,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer": {
+     "knoten": 9081,
+     "gelesen": 715653,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer+einer": {
+     "knoten": 158,
+     "gelesen": 19441,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "kleinste": {
+     "knoten": 137,
+     "gelesen": 16169,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   },
+   "rollen": {
+    "EEE": {
+     "knoten": 1427,
+     "gelesen": 40180,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EEA": {
+     "knoten": 170,
+     "gelesen": 20454,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAE": {
+     "knoten": 1232,
+     "gelesen": 142416,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAA": {
+     "knoten": 137,
+     "gelesen": 16169,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEE": {
+     "knoten": 144,
+     "gelesen": 17323,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEA": {
+     "knoten": 170,
+     "gelesen": 20454,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAE": {
+     "knoten": 137,
+     "gelesen": 16169,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAA": {
+     "knoten": 137,
+     "gelesen": 16169,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   }
+  },
+  "32": {
+   "vorgaben": 25,
+   "zellen": 56,
+   "leiter": {
+    "fest": {
+     "knoten": 100000,
+     "gelesen": 0,
+     "loesungen": 1,
+     "abbruch": true
+    },
+    "fest+leer": {
+     "knoten": 18998,
+     "gelesen": 1666339,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer+einer": {
+     "knoten": 115,
+     "gelesen": 12889,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "kleinste": {
+     "knoten": 97,
+     "gelesen": 10503,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   },
+   "rollen": {
+    "EEE": {
+     "knoten": 294,
+     "gelesen": 10404,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EEA": {
+     "knoten": 97,
+     "gelesen": 10503,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAE": {
+     "knoten": 221,
+     "gelesen": 31031,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAA": {
+     "knoten": 97,
+     "gelesen": 10503,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEE": {
+     "knoten": 97,
+     "gelesen": 10503,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEA": {
+     "knoten": 97,
+     "gelesen": 10503,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAE": {
+     "knoten": 97,
+     "gelesen": 10503,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAA": {
+     "knoten": 97,
+     "gelesen": 10503,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   }
+  },
+  "33": {
+   "vorgaben": 23,
+   "zellen": 58,
+   "leiter": {
+    "fest": {
+     "knoten": 100000,
+     "gelesen": 0,
+     "loesungen": 0,
+     "abbruch": true
+    },
+    "fest+leer": {
+     "knoten": 23595,
+     "gelesen": 2860622,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer+einer": {
+     "knoten": 117,
+     "gelesen": 13611,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "kleinste": {
+     "knoten": 78,
+     "gelesen": 8993,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   },
+   "rollen": {
+    "EEE": {
+     "knoten": 146,
+     "gelesen": 3873,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EEA": {
+     "knoten": 82,
+     "gelesen": 9237,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAE": {
+     "knoten": 146,
+     "gelesen": 15249,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAA": {
+     "knoten": 78,
+     "gelesen": 8993,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEE": {
+     "knoten": 82,
+     "gelesen": 9237,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEA": {
+     "knoten": 82,
+     "gelesen": 9237,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAE": {
+     "knoten": 78,
+     "gelesen": 8993,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAA": {
+     "knoten": 78,
+     "gelesen": 8993,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   }
+  },
+  "34": {
+   "vorgaben": 23,
+   "zellen": 58,
+   "leiter": {
+    "fest": {
+     "knoten": 95488,
+     "gelesen": 0,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer": {
+     "knoten": 3837,
+     "gelesen": 341603,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer+einer": {
+     "knoten": 78,
+     "gelesen": 8917,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "kleinste": {
+     "knoten": 78,
+     "gelesen": 8917,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   },
+   "rollen": {
+    "EEE": {
+     "knoten": 84,
+     "gelesen": 2452,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EEA": {
+     "knoten": 78,
+     "gelesen": 8917,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAE": {
+     "knoten": 84,
+     "gelesen": 9745,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAA": {
+     "knoten": 78,
+     "gelesen": 8917,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEE": {
+     "knoten": 78,
+     "gelesen": 8917,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEA": {
+     "knoten": 78,
+     "gelesen": 8917,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAE": {
+     "knoten": 78,
+     "gelesen": 8917,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAA": {
+     "knoten": 78,
+     "gelesen": 8917,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   }
+  },
+  "35": {
+   "vorgaben": 22,
+   "zellen": 59,
+   "leiter": {
+    "fest": {
+     "knoten": 100000,
+     "gelesen": 0,
+     "loesungen": 1,
+     "abbruch": true
+    },
+    "fest+leer": {
+     "knoten": 26039,
+     "gelesen": 2514934,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer+einer": {
+     "knoten": 132,
+     "gelesen": 13063,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "kleinste": {
+     "knoten": 110,
+     "gelesen": 11095,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   },
+   "rollen": {
+    "EEE": {
+     "knoten": 1816,
+     "gelesen": 59524,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EEA": {
+     "knoten": 114,
+     "gelesen": 11267,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAE": {
+     "knoten": 1607,
+     "gelesen": 212485,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAA": {
+     "knoten": 110,
+     "gelesen": 11095,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEE": {
+     "knoten": 114,
+     "gelesen": 11267,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEA": {
+     "knoten": 114,
+     "gelesen": 11267,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAE": {
+     "knoten": 110,
+     "gelesen": 11095,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAA": {
+     "knoten": 110,
+     "gelesen": 11095,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   }
+  },
+  "36": {
+   "vorgaben": 26,
+   "zellen": 55,
+   "leiter": {
+    "fest": {
+     "knoten": 12961,
+     "gelesen": 0,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer": {
+     "knoten": 1912,
+     "gelesen": 167863,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer+einer": {
+     "knoten": 69,
+     "gelesen": 8192,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "kleinste": {
+     "knoten": 70,
+     "gelesen": 8545,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   },
+   "rollen": {
+    "EEE": {
+     "knoten": 391,
+     "gelesen": 11208,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EEA": {
+     "knoten": 71,
+     "gelesen": 8649,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAE": {
+     "knoten": 245,
+     "gelesen": 29221,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAA": {
+     "knoten": 70,
+     "gelesen": 8545,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEE": {
+     "knoten": 71,
+     "gelesen": 8649,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEA": {
+     "knoten": 71,
+     "gelesen": 8649,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAE": {
+     "knoten": 70,
+     "gelesen": 8545,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAA": {
+     "knoten": 70,
+     "gelesen": 8545,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   }
+  },
+  "37": {
+   "vorgaben": 24,
+   "zellen": 57,
+   "leiter": {
+    "fest": {
+     "knoten": 48636,
+     "gelesen": 0,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer": {
+     "knoten": 6326,
+     "gelesen": 624406,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer+einer": {
+     "knoten": 157,
+     "gelesen": 18073,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "kleinste": {
+     "knoten": 113,
+     "gelesen": 12686,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   },
+   "rollen": {
+    "EEE": {
+     "knoten": 970,
+     "gelesen": 33323,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EEA": {
+     "knoten": 113,
+     "gelesen": 12686,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAE": {
+     "knoten": 801,
+     "gelesen": 112801,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAA": {
+     "knoten": 113,
+     "gelesen": 12686,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEE": {
+     "knoten": 113,
+     "gelesen": 12686,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEA": {
+     "knoten": 113,
+     "gelesen": 12686,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAE": {
+     "knoten": 113,
+     "gelesen": 12686,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAA": {
+     "knoten": 113,
+     "gelesen": 12686,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   }
+  },
+  "38": {
+   "vorgaben": 25,
+   "zellen": 56,
+   "leiter": {
+    "fest": {
+     "knoten": 100000,
+     "gelesen": 0,
+     "loesungen": 1,
+     "abbruch": true
+    },
+    "fest+leer": {
+     "knoten": 5271,
+     "gelesen": 445634,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer+einer": {
+     "knoten": 248,
+     "gelesen": 28730,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "kleinste": {
+     "knoten": 72,
+     "gelesen": 8446,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   },
+   "rollen": {
+    "EEE": {
+     "knoten": 302,
+     "gelesen": 9966,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EEA": {
+     "knoten": 72,
+     "gelesen": 8446,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAE": {
+     "knoten": 236,
+     "gelesen": 30681,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAA": {
+     "knoten": 72,
+     "gelesen": 8446,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEE": {
+     "knoten": 72,
+     "gelesen": 8446,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEA": {
+     "knoten": 72,
+     "gelesen": 8446,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAE": {
+     "knoten": 72,
+     "gelesen": 8446,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAA": {
+     "knoten": 72,
+     "gelesen": 8446,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   }
+  },
+  "39": {
+   "vorgaben": 25,
+   "zellen": 56,
+   "leiter": {
+    "fest": {
+     "knoten": 72615,
+     "gelesen": 0,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer": {
+     "knoten": 9260,
+     "gelesen": 880016,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer+einer": {
+     "knoten": 79,
+     "gelesen": 8265,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "kleinste": {
+     "knoten": 61,
+     "gelesen": 6826,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   },
+   "rollen": {
+    "EEE": {
+     "knoten": 783,
+     "gelesen": 27145,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EEA": {
+     "knoten": 61,
+     "gelesen": 6826,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAE": {
+     "knoten": 337,
+     "gelesen": 45711,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAA": {
+     "knoten": 61,
+     "gelesen": 6826,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEE": {
+     "knoten": 61,
+     "gelesen": 6826,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEA": {
+     "knoten": 61,
+     "gelesen": 6826,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAE": {
+     "knoten": 61,
+     "gelesen": 6826,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAA": {
+     "knoten": 61,
+     "gelesen": 6826,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   }
+  },
+  "40": {
+   "vorgaben": 26,
+   "zellen": 55,
+   "leiter": {
+    "fest": {
+     "knoten": 100000,
+     "gelesen": 0,
+     "loesungen": 1,
+     "abbruch": true
+    },
+    "fest+leer": {
+     "knoten": 20232,
+     "gelesen": 1797139,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer+einer": {
+     "knoten": 65,
+     "gelesen": 6935,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "kleinste": {
+     "knoten": 62,
+     "gelesen": 6749,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   },
+   "rollen": {
+    "EEE": {
+     "knoten": 1029,
+     "gelesen": 37229,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EEA": {
+     "knoten": 63,
+     "gelesen": 6806,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAE": {
+     "knoten": 908,
+     "gelesen": 127448,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAA": {
+     "knoten": 62,
+     "gelesen": 6749,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEE": {
+     "knoten": 63,
+     "gelesen": 6806,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEA": {
+     "knoten": 63,
+     "gelesen": 6806,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAE": {
+     "knoten": 62,
+     "gelesen": 6749,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAA": {
+     "knoten": 62,
+     "gelesen": 6749,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   }
+  }
+ },
+ "rollen": {
+  "q8": {
+   "EEE": {
+    "knoten": 1360,
+    "gelesen": 3694,
+    "loesungen": 92,
+    "abbruch": false
+   },
+   "EAE": {
+    "knoten": 1234,
+    "gelesen": 6630,
+    "loesungen": 92,
+    "abbruch": false
+   },
+   "EAA": {
+    "knoten": 1200,
+    "gelesen": 6533,
+    "loesungen": 92,
+    "abbruch": false
+   },
+   "AAA": {
+    "knoten": 1198,
+    "gelesen": 6527,
+    "loesungen": 92,
+    "abbruch": false
+   }
+  },
+  "q9": {
+   "EEE": {
+    "knoten": 5399,
+    "gelesen": 15459,
+    "loesungen": 352,
+    "abbruch": false
+   },
+   "EAE": {
+    "knoten": 4947,
+    "gelesen": 27974,
+    "loesungen": 352,
+    "abbruch": false
+   },
+   "EAA": {
+    "knoten": 4694,
+    "gelesen": 26948,
+    "loesungen": 352,
+    "abbruch": false
+   },
+   "AAA": {
+    "knoten": 4662,
+    "gelesen": 26741,
+    "loesungen": 352,
+    "abbruch": false
+   }
+  },
+  "q10": {
+   "EEE": {
+    "knoten": 19744,
+    "gelesen": 62894,
+    "loesungen": 724,
+    "abbruch": false
+   },
+   "EAE": {
+    "knoten": 17728,
+    "gelesen": 110965,
+    "loesungen": 724,
+    "abbruch": false
+   },
+   "EAA": {
+    "knoten": 16627,
+    "gelesen": 106385,
+    "loesungen": 724,
+    "abbruch": false
+   },
+   "AAA": {
+    "knoten": 16447,
+    "gelesen": 104789,
+    "loesungen": 724,
+    "abbruch": false
+   }
+  },
+  "q11": {
+   "EEE": {
+    "knoten": 85939,
+    "gelesen": 286527,
+    "loesungen": 2680,
+    "abbruch": false
+   },
+   "EAE": {
+    "knoten": 76557,
+    "gelesen": 504075,
+    "loesungen": 2680,
+    "abbruch": false
+   },
+   "EAA": {
+    "knoten": 71280,
+    "gelesen": 480574,
+    "loesungen": 2680,
+    "abbruch": false
+   },
+   "AAA": {
+    "knoten": 69527,
+    "gelesen": 467734,
+    "loesungen": 2680,
+    "abbruch": false
+   }
+  },
+  "q12": {
+   "EEE": {
+    "knoten": 416828,
+    "gelesen": 1427786,
+    "loesungen": 14200,
+    "abbruch": false
+   },
+   "EAE": {
+    "knoten": 368544,
+    "gelesen": 2503551,
+    "loesungen": 14200,
+    "abbruch": false
+   },
+   "EAA": {
+    "knoten": 340547,
+    "gelesen": 2368312,
+    "loesungen": 14200,
+    "abbruch": false
+   },
+   "AAA": {
+    "knoten": 327812,
+    "gelesen": 2273784,
+    "loesungen": 14200,
+    "abbruch": false
+   }
+  },
+  "p320": {
+   "EEE": {
+    "knoten": 27292,
+    "gelesen": 527229,
+    "loesungen": 2,
+    "abbruch": false
+   },
+   "EAE": {
+    "knoten": 27252,
+    "gelesen": 571507,
+    "loesungen": 2,
+    "abbruch": false
+   },
+   "EEA": {
+    "knoten": 27272,
+    "gelesen": 571542,
+    "loesungen": 2,
+    "abbruch": false
+   },
+   "EAA": {
+    "knoten": 27202,
+    "gelesen": 571454,
+    "loesungen": 2,
+    "abbruch": false
+   },
+   "AAA": {
+    "knoten": 21802,
+    "gelesen": 391956,
+    "loesungen": 2,
+    "abbruch": false
+   },
+   "optionen": 1182
+  },
+  "p320g": {
+   "EEE": {
+    "knoten": 19527,
+    "gelesen": 303347,
+    "loesungen": 2,
+    "abbruch": false
+   },
+   "EAE": {
+    "knoten": 18173,
+    "gelesen": 342436,
+    "loesungen": 2,
+    "abbruch": false
+   },
+   "EEA": {
+    "knoten": 13055,
+    "gelesen": 282992,
+    "loesungen": 2,
+    "abbruch": false
+   },
+   "EAA": {
+    "knoten": 12542,
+    "gelesen": 280451,
+    "loesungen": 2,
+    "abbruch": false
+   },
+   "AAA": {
+    "knoten": 1258,
+    "gelesen": 25424,
+    "loesungen": 2,
+    "abbruch": false
+   },
+   "optionen": 716
+  },
+  "p415": {
+   "EEE": {
+    "knoten": 458066,
+    "gelesen": 6423192,
+    "loesungen": 368,
+    "abbruch": false
+   },
+   "EAE": {
+    "knoten": 451733,
+    "gelesen": 7041123,
+    "loesungen": 368,
+    "abbruch": false
+   },
+   "EEA": {
+    "knoten": 454874,
+    "gelesen": 7053588,
+    "loesungen": 368,
+    "abbruch": false
+   },
+   "EAA": {
+    "knoten": 448733,
+    "gelesen": 7031790,
+    "loesungen": 368,
+    "abbruch": false
+   },
+   "AAA": {
+    "knoten": 380445,
+    "gelesen": 5359207,
+    "loesungen": 368,
+    "abbruch": false
+   },
+   "optionen": 1618
+  },
+  "p415g": {
+   "EEE": {
+    "knoten": 448077,
+    "gelesen": 5462614,
+    "loesungen": 368,
+    "abbruch": false
+   },
+   "EAE": {
+    "knoten": 441295,
+    "gelesen": 6103387,
+    "loesungen": 368,
+    "abbruch": false
+   },
+   "EEA": {
+    "knoten": 443042,
+    "gelesen": 6101742,
+    "loesungen": 368,
+    "abbruch": false
+   },
+   "EAA": {
+    "knoten": 436832,
+    "gelesen": 6078932,
+    "loesungen": 368,
+    "abbruch": false
+   },
+   "AAA": {
+    "knoten": 258701,
+    "gelesen": 3922534,
+    "loesungen": 368,
+    "abbruch": false
+   },
+   "optionen": 1375
+  }
+ },
+ "nur_teile": {
+  "p320": {
+   "knoten": 20000000,
+   "loesungen": 0,
+   "abbruch": true
+  },
+  "p415": {
+   "knoten": 20000000,
+   "loesungen": 14,
+   "abbruch": true
+  },
+  "p320g": {
+   "knoten": 11617,
+   "loesungen": 2,
+   "abbruch": false
+  }
+ },
+ "latein": {
+  "10": {
+   "ZZZ": {
+    "median": 96.5,
+    "max": 2724,
+    "abbrueche": 0,
+    "anzahl": 20
+   },
+   "ZAA": {
+    "median": 60.0,
+    "max": 68,
+    "abbrueche": 0,
+    "anzahl": 20
+   },
+   "AAA": {
+    "median": 60.0,
+    "max": 64,
+    "abbrueche": 0,
+    "anzahl": 20
+   }
+  },
+  "14": {
+   "ZZZ": {
+    "median": 242.5,
+    "max": 2000000,
+    "abbrueche": 5,
+    "anzahl": 20
+   },
+   "ZAA": {
+    "median": 117.0,
+    "max": 167,
+    "abbrueche": 0,
+    "anzahl": 20
+   },
+   "AAA": {
+    "median": 117.0,
+    "max": 147,
+    "abbrueche": 0,
+    "anzahl": 20
+   }
+  }
+ },
+ "zufall": {
+  "q8": {
+   "budget": null,
+   "ohne": {
+    "knoten": [
+     2833,
+     2824,
+     2918,
+     2714,
+     2678,
+     3073,
+     2953,
+     2865,
+     2993,
+     2629,
+     2684,
+     2657,
+     3042,
+     2901,
+     2762,
+     3065,
+     2727,
+     2935,
+     2857,
+     2653
+    ],
+    "abbrueche": 0,
+    "loesungen": [
+     92
+    ]
+   },
+   "mit": {
+    "knoten": [
+     1272,
+     1316,
+     1233,
+     1292,
+     1194,
+     1388,
+     1468,
+     1333,
+     1212,
+     1199,
+     1209,
+     1243,
+     1454,
+     1393,
+     1233,
+     1380,
+     1214,
+     1326,
+     1242,
+     1265
+    ],
+    "abbrueche": 0,
+    "loesungen": [
+     92
+    ]
+   },
+   "kleinste": 1198
+  },
+  "q10": {
+   "budget": null,
+   "ohne": {
+    "knoten": [
+     56686,
+     61562,
+     58822,
+     61249,
+     60271,
+     59121,
+     56977,
+     57259,
+     61190,
+     59122,
+     56484,
+     56204,
+     55437,
+     63517,
+     61463,
+     57793,
+     64376,
+     65217,
+     60334,
+     59407
+    ],
+    "abbrueche": 0,
+    "loesungen": [
+     724
+    ]
+   },
+   "mit": {
+    "knoten": [
+     18612,
+     21001,
+     18554,
+     20089,
+     19471,
+     19450,
+     18841,
+     19696,
+     20315,
+     17417,
+     18886,
+     17972,
+     17434,
+     19736,
+     19491,
+     18443,
+     20515,
+     21443,
+     18205,
+     18950
+    ],
+    "abbrueche": 0,
+    "loesungen": [
+     724
+    ]
+   },
+   "kleinste": 16447
+  },
+  "p320": {
+   "budget": 1000000,
+   "ohne": {
+    "knoten": [
+     1000000,
+     1000000,
+     1000000,
+     1000000,
+     1000000
+    ],
+    "abbrueche": 5,
+    "loesungen": []
+   },
+   "mit": {
+    "knoten": [
+     1000000,
+     1000000,
+     1000000,
+     1000000,
+     1000000
+    ],
+    "abbrueche": 5,
+    "loesungen": []
+   },
+   "kleinste": 21802
+  }
+ },
+ "gleichstand": {
+  "q8": {
+   "klein": 1198,
+   "gross": 1198,
+   "zufall": [
+    1063,
+    984,
+    947,
+    961,
+    962,
+    1078,
+    1095,
+    1077,
+    1004,
+    948
+   ],
+   "gross_einer_klein": 1187
+  },
+  "q10": {
+   "klein": 16447,
+   "gross": 16447,
+   "zufall": [
+    12754,
+    15107,
+    12655,
+    14103,
+    13904,
+    13101,
+    13110,
+    13141,
+    13750,
+    11717
+   ],
+   "gross_einer_klein": 16316
+  },
+  "q12": {
+   "klein": 327812,
+   "gross": 327812,
+   "zufall": [
+    227330,
+    267993,
+    254122
+   ],
+   "gross_einer_klein": 326742
+  },
+  "p320": {
+   "klein": 21802,
+   "gross": 23067,
+   "zufall": [
+    21941,
+    22298,
+    23830,
+    22891,
+    22164,
+    21983,
+    23194,
+    22965,
+    23240,
+    22470
+   ],
+   "gross_einer_klein": 23067
+  },
+  "p415": {
+   "klein": 380445,
+   "gross": 431095,
+   "zufall": [
+    426299,
+    383560,
+    427425
+   ],
+   "gross_einer_klein": 431026
+  },
+  "sudoku": {
+   "median": 1.0,
+   "min": 0.46715328467153283,
+   "max": 3.2325581395348837,
+   "anzahl": 40
+  }
+ },
+ "reihenfolge": {
+  "v_fest kurz fest": {
+   "knoten": 39046,
+   "loesungen": 2,
+   "abbruch": false
+  },
+  "v_fest kurz kleinste": {
+   "knoten": 21802,
+   "loesungen": 2,
+   "abbruch": false
+  },
+  "v_fest lang fest": {
+   "knoten": 20000000,
+   "loesungen": 0,
+   "abbruch": true
+  },
+  "v_fest lang kleinste": {
+   "knoten": 21804,
+   "loesungen": 2,
+   "abbruch": false
+  },
+  "v_frei kurz fest": {
+   "knoten": 71190,
+   "loesungen": 8,
+   "abbruch": false
+  },
+  "v_frei kurz kleinste": {
+   "knoten": 32575,
+   "loesungen": 8,
+   "abbruch": false
+  },
+  "v_frei lang fest": {
+   "knoten": 20000000,
+   "loesungen": 0,
+   "abbruch": true
+  },
+  "v_frei lang kleinste": {
+   "knoten": 32643,
+   "loesungen": 8,
+   "abbruch": false
+  }
+ },
+ "kosten": {
+  "q8": {
+   "fest": {
+    "knoten": 2056,
+    "updates": 30577,
+    "gelesen": 0,
+    "loesungen": 92,
+    "abbruch": false
+   },
+   "kleinste": {
+    "knoten": 1198,
+    "updates": 21121,
+    "gelesen": 7104,
+    "loesungen": 92,
+    "abbruch": false
+   },
+   "ab0": {
+    "knoten": 1198,
+    "updates": 21121,
+    "gelesen": 6527,
+    "loesungen": 92,
+    "abbruch": false
+   },
+   "ab1": {
+    "knoten": 1372,
+    "updates": 22879,
+    "gelesen": 3984,
+    "loesungen": 92,
+    "abbruch": false
+   }
+  },
+  "q10": {
+   "fest": {
+    "knoten": 35538,
+    "updates": 540439,
+    "gelesen": 0,
+    "loesungen": 724,
+    "abbruch": false
+   },
+   "kleinste": {
+    "knoten": 16447,
+    "updates": 308947,
+    "gelesen": 115630,
+    "loesungen": 724,
+    "abbruch": false
+   },
+   "ab0": {
+    "knoten": 16447,
+    "updates": 308947,
+    "gelesen": 104789,
+    "loesungen": 724,
+    "abbruch": false
+   },
+   "ab1": {
+    "knoten": 19602,
+    "updates": 341013,
+    "gelesen": 65403,
+    "loesungen": 724,
+    "abbruch": false
+   }
+  },
+  "p320": {
+   "fest": {
+    "knoten": 39046,
+    "updates": 13906771,
+    "gelesen": 0,
+    "loesungen": 2,
+    "abbruch": false
+   },
+   "kleinste": {
+    "knoten": 21802,
+    "updates": 7682880,
+    "gelesen": 687306,
+    "loesungen": 2,
+    "abbruch": false
+   },
+   "ab0": {
+    "knoten": 21802,
+    "updates": 7682880,
+    "gelesen": 391956,
+    "loesungen": 2,
+    "abbruch": false
+   },
+   "ab1": {
+    "knoten": 22791,
+    "updates": 7825474,
+    "gelesen": 353502,
+    "loesungen": 2,
+    "abbruch": false
+   }
+  },
+  "sudoku": {
+   "fest": {
+    "knoten": 2763299,
+    "updates": 43278610,
+    "gelesen": 0,
+    "abbrueche": 20,
+    "median_knoten": 97744.0,
+    "median_updates": 1356081.0,
+    "median_gelesen": 0.0
+   },
+   "kleinste": {
+    "knoten": 3134,
+    "updates": 49625,
+    "gelesen": 363536,
+    "abbrueche": 0,
+    "median_knoten": 68.5,
+    "median_updates": 1039.0,
+    "median_gelesen": 7616.0
+   },
+   "ab0": {
+    "knoten": 3134,
+    "updates": 49625,
+    "gelesen": 358775,
+    "abbrueche": 0,
+    "median_knoten": 68.5,
+    "median_updates": 1039.0,
+    "median_gelesen": 7551.5
+   },
+   "ab1": {
+    "knoten": 3560,
+    "updates": 55835,
+    "gelesen": 88117,
+    "abbrueche": 0,
+    "median_knoten": 74.0,
+    "median_updates": 1126.0,
+    "median_gelesen": 1788.5
+   },
+   "ab1_gegen_kleinste": {
+    "knoten": 1.0469208211143695,
+    "gelesen": 0.2429655570579924
+   }
+  }
+ },
+ "fokus": {
+  "paare": {
+   "dom22 m6": {
+    "a": {
+     "knoten": 4,
+     "loesungen": 2
+    },
+    "b": {
+     "knoten": 944,
+     "loesungen": 0
+    },
+    "laeufe": {
+     "kleinste A": {
+      "knoten": 1892,
+      "loesungen": 0,
+      "abbruch": false
+     },
+     "kleinste B": {
+      "knoten": 944,
+      "loesungen": 0,
+      "abbruch": false
+     },
+     "blockweise A": {
+      "knoten": 1892,
+      "loesungen": 0,
+      "abbruch": false
+     },
+     "blockweise B": {
+      "knoten": 944,
+      "loesungen": 0,
+      "abbruch": false
+     },
+     "fest A": {
+      "knoten": 10702,
+      "loesungen": 0,
+      "abbruch": false
+     },
+     "fest B": {
+      "knoten": 5349,
+      "loesungen": 0,
+      "abbruch": false
+     }
+    },
+    "formel": {
+     "A": 1892,
+     "B": 944
+    }
+   },
+   "dom24 m6": {
+    "a": {
+     "knoten": 15,
+     "loesungen": 5
+    },
+    "b": {
+     "knoten": 944,
+     "loesungen": 0
+    },
+    "laeufe": {
+     "kleinste A": {
+      "knoten": 4735,
+      "loesungen": 0,
+      "abbruch": false
+     },
+     "kleinste B": {
+      "knoten": 944,
+      "loesungen": 0,
+      "abbruch": false
+     },
+     "blockweise A": {
+      "knoten": 4735,
+      "loesungen": 0,
+      "abbruch": false
+     },
+     "blockweise B": {
+      "knoten": 944,
+      "loesungen": 0,
+      "abbruch": false
+     },
+     "fest A": {
+      "knoten": 26760,
+      "loesungen": 0,
+      "abbruch": false
+     },
+     "fest B": {
+      "knoten": 5349,
+      "loesungen": 0,
+      "abbruch": false
+     }
+    },
+    "formel": {
+     "A": 4735,
+     "B": 944
+    }
+   },
+   "dom26 m6": {
+    "a": {
+     "knoten": 44,
+     "loesungen": 13
+    },
+    "b": {
+     "knoten": 944,
+     "loesungen": 0
+    },
+    "laeufe": {
+     "kleinste A": {
+      "knoten": 12316,
+      "loesungen": 0,
+      "abbruch": false
+     },
+     "kleinste B": {
+      "knoten": 944,
+      "loesungen": 0,
+      "abbruch": false
+     },
+     "blockweise A": {
+      "knoten": 12316,
+      "loesungen": 0,
+      "abbruch": false
+     },
+     "blockweise B": {
+      "knoten": 944,
+      "loesungen": 0,
+      "abbruch": false
+     },
+     "fest A": {
+      "knoten": 69581,
+      "loesungen": 0,
+      "abbruch": false
+     },
+     "fest B": {
+      "knoten": 5349,
+      "loesungen": 0,
+      "abbruch": false
+     }
+    },
+    "formel": {
+     "A": 12316,
+     "B": 944
+    }
+   },
+   "dom28 m6": {
+    "a": {
+     "knoten": 120,
+     "loesungen": 34
+    },
+    "b": {
+     "knoten": 944,
+     "loesungen": 0
+    },
+    "laeufe": {
+     "kleinste A": {
+      "knoten": 32216,
+      "loesungen": 0,
+      "abbruch": false
+     },
+     "kleinste B": {
+      "knoten": 944,
+      "loesungen": 0,
+      "abbruch": false
+     },
+     "blockweise A": {
+      "knoten": 32216,
+      "loesungen": 0,
+      "abbruch": false
+     },
+     "blockweise B": {
+      "knoten": 944,
+      "loesungen": 0,
+      "abbruch": false
+     },
+     "fest A": {
+      "knoten": 181986,
+      "loesungen": 0,
+      "abbruch": false
+     },
+     "fest B": {
+      "knoten": 5349,
+      "loesungen": 0,
+      "abbruch": false
+     }
+    },
+    "formel": {
+     "A": 32216,
+     "B": 944
+    }
+   },
+   "dom210 m6": {
+    "a": {
+     "knoten": 319,
+     "loesungen": 89
+    },
+    "b": {
+     "knoten": 944,
+     "loesungen": 0
+    },
+    "laeufe": {
+     "kleinste A": {
+      "knoten": 84335,
+      "loesungen": 0,
+      "abbruch": false
+     },
+     "kleinste B": {
+      "knoten": 944,
+      "loesungen": 0,
+      "abbruch": false
+     },
+     "blockweise A": {
+      "knoten": 84335,
+      "loesungen": 0,
+      "abbruch": false
+     },
+     "blockweise B": {
+      "knoten": 944,
+      "loesungen": 0,
+      "abbruch": false
+     },
+     "fest A": {
+      "knoten": 476380,
+      "loesungen": 0,
+      "abbruch": false
+     },
+     "fest B": {
+      "knoten": 5349,
+      "loesungen": 0,
+      "abbruch": false
+     }
+    },
+    "formel": {
+     "A": 84335,
+     "B": 944
+    }
+   },
+   "q6 m6": {
+    "a": {
+     "knoten": 110,
+     "loesungen": 4
+    },
+    "b": {
+     "knoten": 944,
+     "loesungen": 0
+    },
+    "laeufe": {
+     "kleinste A": {
+      "knoten": 944,
+      "loesungen": 0,
+      "abbruch": false
+     },
+     "kleinste B": {
+      "knoten": 944,
+      "loesungen": 0,
+      "abbruch": false
+     },
+     "blockweise A": {
+      "knoten": 3886,
+      "loesungen": 0,
+      "abbruch": false
+     },
+     "blockweise B": {
+      "knoten": 944,
+      "loesungen": 0,
+      "abbruch": false
+     },
+     "fest A": {
+      "knoten": 21548,
+      "loesungen": 0,
+      "abbruch": false
+     },
+     "fest B": {
+      "knoten": 5349,
+      "loesungen": 0,
+      "abbruch": false
+     }
+    },
+    "formel": {
+     "A": 3886,
+     "B": 944
+    }
+   },
+   "q8 m4": {
+    "a": {
+     "knoten": 1198,
+     "loesungen": 92
+    },
+    "b": {
+     "knoten": 10,
+     "loesungen": 0
+    },
+    "laeufe": {
+     "kleinste A": {
+      "knoten": 10,
+      "loesungen": 0,
+      "abbruch": false
+     },
+     "kleinste B": {
+      "knoten": 10,
+      "loesungen": 0,
+      "abbruch": false
+     },
+     "blockweise A": {
+      "knoten": 2118,
+      "loesungen": 0,
+      "abbruch": false
+     },
+     "blockweise B": {
+      "knoten": 10,
+      "loesungen": 0,
+      "abbruch": false
+     },
+     "fest A": {
+      "knoten": 5092,
+      "loesungen": 0,
+      "abbruch": false
+     },
+     "fest B": {
+      "knoten": 33,
+      "loesungen": 0,
+      "abbruch": false
+     }
+    },
+    "formel": {
+     "A": 2118,
+     "B": 10
+    }
+   },
+   "dom44 dom44": {
+    "a": {
+     "knoten": 132,
+     "loesungen": 36
+    },
+    "b": {
+     "knoten": 132,
+     "loesungen": 36
+    },
+    "laeufe": {
+     "kleinste A": {
+      "knoten": 4884,
+      "loesungen": 1296,
+      "abbruch": false
+     },
+     "kleinste B": {
+      "knoten": 4884,
+      "loesungen": 1296,
+      "abbruch": false
+     },
+     "blockweise A": {
+      "knoten": 4884,
+      "loesungen": 1296,
+      "abbruch": false
+     },
+     "blockweise B": {
+      "knoten": 4884,
+      "loesungen": 1296,
+      "abbruch": false
+     },
+     "fest A": {
+      "knoten": 5365,
+      "loesungen": 1296,
+      "abbruch": false
+     },
+     "fest B": {
+      "knoten": 5365,
+      "loesungen": 1296,
+      "abbruch": false
+     }
+    },
+    "formel": {
+     "A": 4884,
+     "B": 4884
+    }
+   },
+   "q6 q6": {
+    "a": {
+     "knoten": 110,
+     "loesungen": 4
+    },
+    "b": {
+     "knoten": 110,
+     "loesungen": 4
+    },
+    "laeufe": {
+     "kleinste A": {
+      "knoten": 550,
+      "loesungen": 16,
+      "abbruch": false
+     },
+     "kleinste B": {
+      "knoten": 550,
+      "loesungen": 16,
+      "abbruch": false
+     },
+     "blockweise A": {
+      "knoten": 550,
+      "loesungen": 16,
+      "abbruch": false
+     },
+     "blockweise B": {
+      "knoten": 550,
+      "loesungen": 16,
+      "abbruch": false
+     },
+     "fest A": {
+      "knoten": 760,
+      "loesungen": 16,
+      "abbruch": false
+     },
+     "fest B": {
+      "knoten": 760,
+      "loesungen": 16,
+      "abbruch": false
+     }
+    },
+    "formel": {
+     "A": 550,
+     "B": 550
+    }
+   },
+   "q8 dom26": {
+    "a": {
+     "knoten": 1198,
+     "loesungen": 92
+    },
+    "b": {
+     "knoten": 44,
+     "loesungen": 13
+    },
+    "laeufe": {
+     "kleinste A": {
+      "knoten": 15618,
+      "loesungen": 1196,
+      "abbruch": false
+     },
+     "kleinste B": {
+      "knoten": 15618,
+      "loesungen": 1196,
+      "abbruch": false
+     },
+     "blockweise A": {
+      "knoten": 5246,
+      "loesungen": 1196,
+      "abbruch": false
+     },
+     "blockweise B": {
+      "knoten": 15618,
+      "loesungen": 1196,
+      "abbruch": false
+     },
+     "fest A": {
+      "knoten": 6104,
+      "loesungen": 1196,
+      "abbruch": false
+     },
+     "fest B": {
+      "knoten": 26772,
+      "loesungen": 1196,
+      "abbruch": false
+     }
+    },
+    "formel": {
+     "A": 5246,
+     "B": 15618
+    }
+   },
+   "dom45 q6": {
+    "a": {
+     "knoten": 359,
+     "loesungen": 95
+    },
+    "b": {
+     "knoten": 110,
+     "loesungen": 4
+    },
+    "laeufe": {
+     "kleinste A": {
+      "knoten": 10809,
+      "loesungen": 380,
+      "abbruch": false
+     },
+     "kleinste B": {
+      "knoten": 10809,
+      "loesungen": 380,
+      "abbruch": false
+     },
+     "blockweise A": {
+      "knoten": 10809,
+      "loesungen": 380,
+      "abbruch": false
+     },
+     "blockweise B": {
+      "knoten": 1546,
+      "loesungen": 380,
+      "abbruch": false
+     },
+     "fest A": {
+      "knoten": 14846,
+      "loesungen": 380,
+      "abbruch": false
+     },
+     "fest B": {
+      "knoten": 1776,
+      "loesungen": 380,
+      "abbruch": false
+     }
+    },
+    "formel": {
+     "A": 10809,
+     "B": 1546
+    }
+   }
+  },
+  "weitere": {
+   "m4 m4": {
+    "a": {
+     "knoten": 10,
+     "loesungen": 0
+    },
+    "b": {
+     "knoten": 10,
+     "loesungen": 0
+    },
+    "laeufe": {
+     "kleinste A": {
+      "knoten": 10,
+      "loesungen": 0,
+      "abbruch": false
+     },
+     "kleinste B": {
+      "knoten": 10,
+      "loesungen": 0,
+      "abbruch": false
+     },
+     "blockweise A": {
+      "knoten": 10,
+      "loesungen": 0,
+      "abbruch": false
+     },
+     "blockweise B": {
+      "knoten": 10,
+      "loesungen": 0,
+      "abbruch": false
+     },
+     "fest A": {
+      "knoten": 33,
+      "loesungen": 0,
+      "abbruch": false
+     },
+     "fest B": {
+      "knoten": 33,
+      "loesungen": 0,
+      "abbruch": false
+     }
+    },
+    "formel": {
+     "A": 10,
+     "B": 10
+    }
+   },
+   "m6 m6": {
+    "a": {
+     "knoten": 944,
+     "loesungen": 0
+    },
+    "b": {
+     "knoten": 944,
+     "loesungen": 0
+    },
+    "laeufe": {
+     "kleinste A": {
+      "knoten": 944,
+      "loesungen": 0,
+      "abbruch": false
+     },
+     "kleinste B": {
+      "knoten": 944,
+      "loesungen": 0,
+      "abbruch": false
+     },
+     "blockweise A": {
+      "knoten": 944,
+      "loesungen": 0,
+      "abbruch": false
+     },
+     "blockweise B": {
+      "knoten": 944,
+      "loesungen": 0,
+      "abbruch": false
+     },
+     "fest A": {
+      "knoten": 5349,
+      "loesungen": 0,
+      "abbruch": false
+     },
+     "fest B": {
+      "knoten": 5349,
+      "loesungen": 0,
+      "abbruch": false
+     }
+    },
+    "formel": {
+     "A": 944,
+     "B": 944
+    }
+   },
+   "q7 q7": {
+    "a": {
+     "knoten": 371,
+     "loesungen": 40
+    },
+    "b": {
+     "knoten": 371,
+     "loesungen": 40
+    },
+    "laeufe": {
+     "kleinste A": {
+      "knoten": 15211,
+      "loesungen": 1600,
+      "abbruch": false
+     },
+     "kleinste B": {
+      "knoten": 15211,
+      "loesungen": 1600,
+      "abbruch": false
+     },
+     "blockweise A": {
+      "knoten": 15211,
+      "loesungen": 1600,
+      "abbruch": false
+     },
+     "blockweise B": {
+      "knoten": 15211,
+      "loesungen": 1600,
+      "abbruch": false
+     },
+     "fest A": {
+      "knoten": 22591,
+      "loesungen": 1600,
+      "abbruch": false
+     },
+     "fest B": {
+      "knoten": 22591,
+      "loesungen": 1600,
+      "abbruch": false
+     }
+    },
+    "formel": {
+     "A": 15211,
+     "B": 15211
+    }
+   },
+   "q8 q6": {
+    "a": {
+     "knoten": 1198,
+     "loesungen": 92
+    },
+    "b": {
+     "knoten": 110,
+     "loesungen": 4
+    },
+    "laeufe": {
+     "kleinste A": {
+      "knoten": 4902,
+      "loesungen": 368,
+      "abbruch": false
+     },
+     "kleinste B": {
+      "knoten": 4902,
+      "loesungen": 368,
+      "abbruch": false
+     },
+     "blockweise A": {
+      "knoten": 11318,
+      "loesungen": 368,
+      "abbruch": false
+     },
+     "blockweise B": {
+      "knoten": 4902,
+      "loesungen": 368,
+      "abbruch": false
+     },
+     "fest A": {
+      "knoten": 16040,
+      "loesungen": 368,
+      "abbruch": false
+     },
+     "fest B": {
+      "knoten": 8376,
+      "loesungen": 368,
+      "abbruch": false
+     }
+    },
+    "formel": {
+     "A": 11318,
+     "B": 4902
+    }
+   },
+   "dom44 m6": {
+    "a": {
+     "knoten": 132,
+     "loesungen": 36
+    },
+    "b": {
+     "knoten": 944,
+     "loesungen": 0
+    },
+    "laeufe": {
+     "kleinste A": {
+      "knoten": 34116,
+      "loesungen": 0,
+      "abbruch": false
+     },
+     "kleinste B": {
+      "knoten": 944,
+      "loesungen": 0,
+      "abbruch": false
+     },
+     "blockweise A": {
+      "knoten": 34116,
+      "loesungen": 0,
+      "abbruch": false
+     },
+     "blockweise B": {
+      "knoten": 944,
+      "loesungen": 0,
+      "abbruch": false
+     },
+     "fest A": {
+      "knoten": 192709,
+      "loesungen": 0,
+      "abbruch": false
+     },
+     "fest B": {
+      "knoten": 5349,
+      "loesungen": 0,
+      "abbruch": false
+     }
+    },
+    "formel": {
+     "A": 34116,
+     "B": 944
+    }
+   }
+  },
+  "sudoku_paare": [
+   {
+    "knoten": 112,
+    "ab": 112,
+    "ba": 112
+   },
+   {
+    "knoten": 249,
+    "ab": 249,
+    "ba": 249
+   },
+   {
+    "knoten": 144,
+    "ab": 144,
+    "ba": 144
+   },
+   {
+    "knoten": 146,
+    "ab": 146,
+    "ba": 146
+   },
+   {
+    "knoten": 127,
+    "ab": 127,
+    "ba": 127
+   },
+   {
+    "knoten": 148,
+    "ab": 148,
+    "ba": 148
+   },
+   {
+    "knoten": 169,
+    "ab": 169,
+    "ba": 169
+   },
+   {
+    "knoten": 146,
+    "ab": 146,
+    "ba": 146
+   },
+   {
+    "knoten": 114,
+    "ab": 114,
+    "ba": 114
+   },
+   {
+    "knoten": 143,
+    "ab": 143,
+    "ba": 143
+   },
+   {
+    "knoten": 205,
+    "ab": 205,
+    "ba": 205
+   },
+   {
+    "knoten": 154,
+    "ab": 154,
+    "ba": 154
+   },
+   {
+    "knoten": 145,
+    "ab": 145,
+    "ba": 145
+   },
+   {
+    "knoten": 237,
+    "ab": 237,
+    "ba": 237
+   },
+   {
+    "knoten": 168,
+    "ab": 168,
+    "ba": 168
+   },
+   {
+    "knoten": 125,
+    "ab": 125,
+    "ba": 125
+   },
+   {
+    "knoten": 235,
+    "ab": 235,
+    "ba": 235
+   },
+   {
+    "knoten": 130,
+    "ab": 130,
+    "ba": 130
+   },
+   {
+    "knoten": 119,
+    "ab": 119,
+    "ba": 119
+   },
+   {
+    "knoten": 118,
+    "ab": 118,
+    "ba": 118
+   }
+  ]
+ },
+ "springen": [
+  {
+   "summen": 1000,
+   "eine": 651,
+   "unter": 290,
+   "zwischen": 59,
+   "ueber": 0,
+   "max_zur_schlechteren": 1.0,
+   "max_zur_besseren": 1.5161290322580645,
+   "familie": [
+    8,
+    2,
+    10,
+    1000
+   ]
+  },
+  {
+   "summen": 1000,
+   "eine": 944,
+   "unter": 15,
+   "zwischen": 34,
+   "ueber": 7,
+   "max_zur_schlechteren": 1.1515151515151516,
+   "max_zur_besseren": 2.25,
+   "familie": [
+    12,
+    3,
+    18,
+    1000
+   ]
+  },
+  {
+   "summen": 1000,
+   "eine": 430,
+   "unter": 358,
+   "zwischen": 212,
+   "ueber": 0,
+   "max_zur_schlechteren": 1.0,
+   "max_zur_besseren": 2.289473684210526,
+   "familie": [
+    12,
+    2,
+    20,
+    1000
+   ]
+  },
+  {
+   "summen": 1000,
+   "eine": 908,
+   "unter": 19,
+   "zwischen": 58,
+   "ueber": 15,
+   "max_zur_schlechteren": 1.4285714285714286,
+   "max_zur_besseren": 2.6470588235294117,
+   "familie": [
+    18,
+    3,
+    30,
+    1000
+   ]
+  },
+  {
+   "summen": 1000,
+   "eine": 684,
+   "unter": 31,
+   "zwischen": 179,
+   "ueber": 106,
+   "max_zur_schlechteren": 1.3804034582132565,
+   "max_zur_besseren": 5.5,
+   "familie": [
+    24,
+    3,
+    60,
+    1000
+   ]
+  },
+  {
+   "summen": 500,
+   "eine": 318,
+   "unter": 22,
+   "zwischen": 109,
+   "ueber": 51,
+   "max_zur_schlechteren": 1.414873417721519,
+   "max_zur_besseren": 4.898020070518037,
+   "familie": [
+    30,
+    3,
+    90,
+    500
+   ]
+  }
+ ],
+ "sudoku_ziffern_zuerst": {
+  "1": {
+   "vorgaben": 24,
+   "zellen": 57,
+   "leiter": {
+    "fest": {
+     "knoten": 100000,
+     "gelesen": 0,
+     "loesungen": 0,
+     "abbruch": true
+    },
+    "fest+leer": {
+     "knoten": 23635,
+     "gelesen": 2601976,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer+einer": {
+     "knoten": 57,
+     "gelesen": 6612,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "kleinste": {
+     "knoten": 57,
+     "gelesen": 6612,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   },
+   "rollen": {
+    "EEE": {
+     "knoten": 70,
+     "gelesen": 1909,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EEA": {
+     "knoten": 57,
+     "gelesen": 6612,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAE": {
+     "knoten": 60,
+     "gelesen": 6826,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAA": {
+     "knoten": 57,
+     "gelesen": 6612,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEE": {
+     "knoten": 57,
+     "gelesen": 6612,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEA": {
+     "knoten": 57,
+     "gelesen": 6612,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAE": {
+     "knoten": 57,
+     "gelesen": 6612,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAA": {
+     "knoten": 57,
+     "gelesen": 6612,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   }
+  },
+  "2": {
+   "vorgaben": 27,
+   "zellen": 54,
+   "leiter": {
+    "fest": {
+     "knoten": 92300,
+     "gelesen": 0,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer": {
+     "knoten": 3047,
+     "gelesen": 286524,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer+einer": {
+     "knoten": 132,
+     "gelesen": 13204,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "kleinste": {
+     "knoten": 132,
+     "gelesen": 13204,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   },
+   "rollen": {
+    "EEE": {
+     "knoten": 2167,
+     "gelesen": 61254,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EEA": {
+     "knoten": 158,
+     "gelesen": 15629,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAE": {
+     "knoten": 899,
+     "gelesen": 105049,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAA": {
+     "knoten": 142,
+     "gelesen": 14389,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEE": {
+     "knoten": 154,
+     "gelesen": 14589,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEA": {
+     "knoten": 152,
+     "gelesen": 14480,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAE": {
+     "knoten": 138,
+     "gelesen": 13338,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAA": {
+     "knoten": 132,
+     "gelesen": 13204,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   }
+  },
+  "3": {
+   "vorgaben": 24,
+   "zellen": 57,
+   "leiter": {
+    "fest": {
+     "knoten": 7423,
+     "gelesen": 0,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer": {
+     "knoten": 1220,
+     "gelesen": 122898,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer+einer": {
+     "knoten": 79,
+     "gelesen": 8297,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "kleinste": {
+     "knoten": 79,
+     "gelesen": 8297,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   },
+   "rollen": {
+    "EEE": {
+     "knoten": 720,
+     "gelesen": 21281,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EEA": {
+     "knoten": 85,
+     "gelesen": 8460,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAE": {
+     "knoten": 424,
+     "gelesen": 52321,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAA": {
+     "knoten": 79,
+     "gelesen": 8297,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEE": {
+     "knoten": 75,
+     "gelesen": 8156,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEA": {
+     "knoten": 85,
+     "gelesen": 8460,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAE": {
+     "knoten": 75,
+     "gelesen": 8156,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAA": {
+     "knoten": 79,
+     "gelesen": 8297,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   }
+  },
+  "4": {
+   "vorgaben": 23,
+   "zellen": 58,
+   "leiter": {
+    "fest": {
+     "knoten": 100000,
+     "gelesen": 0,
+     "loesungen": 0,
+     "abbruch": true
+    },
+    "fest+leer": {
+     "knoten": 53378,
+     "gelesen": 5512541,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer+einer": {
+     "knoten": 97,
+     "gelesen": 11688,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "kleinste": {
+     "knoten": 102,
+     "gelesen": 12324,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   },
+   "rollen": {
+    "EEE": {
+     "knoten": 441,
+     "gelesen": 14368,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EEA": {
+     "knoten": 165,
+     "gelesen": 19186,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAE": {
+     "knoten": 375,
+     "gelesen": 50040,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAA": {
+     "knoten": 94,
+     "gelesen": 11017,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEE": {
+     "knoten": 102,
+     "gelesen": 12862,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEA": {
+     "knoten": 110,
+     "gelesen": 13515,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAE": {
+     "knoten": 94,
+     "gelesen": 11529,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAA": {
+     "knoten": 102,
+     "gelesen": 12324,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   }
+  },
+  "5": {
+   "vorgaben": 24,
+   "zellen": 57,
+   "leiter": {
+    "fest": {
+     "knoten": 100000,
+     "gelesen": 0,
+     "loesungen": 0,
+     "abbruch": true
+    },
+    "fest+leer": {
+     "knoten": 2501,
+     "gelesen": 206249,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer+einer": {
+     "knoten": 77,
+     "gelesen": 9101,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "kleinste": {
+     "knoten": 75,
+     "gelesen": 8817,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   },
+   "rollen": {
+    "EEE": {
+     "knoten": 318,
+     "gelesen": 10709,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EEA": {
+     "knoten": 90,
+     "gelesen": 9915,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAE": {
+     "knoten": 128,
+     "gelesen": 17821,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAA": {
+     "knoten": 75,
+     "gelesen": 8817,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEE": {
+     "knoten": 73,
+     "gelesen": 8614,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEA": {
+     "knoten": 90,
+     "gelesen": 9915,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAE": {
+     "knoten": 73,
+     "gelesen": 8614,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAA": {
+     "knoten": 75,
+     "gelesen": 8817,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   }
+  },
+  "6": {
+   "vorgaben": 26,
+   "zellen": 55,
+   "leiter": {
+    "fest": {
+     "knoten": 17219,
+     "gelesen": 0,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer": {
+     "knoten": 1560,
+     "gelesen": 157703,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer+einer": {
+     "knoten": 55,
+     "gelesen": 6160,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "kleinste": {
+     "knoten": 55,
+     "gelesen": 6160,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   },
+   "rollen": {
+    "EEE": {
+     "knoten": 111,
+     "gelesen": 2835,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EEA": {
+     "knoten": 55,
+     "gelesen": 6160,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAE": {
+     "knoten": 100,
+     "gelesen": 10227,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAA": {
+     "knoten": 55,
+     "gelesen": 6160,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEE": {
+     "knoten": 55,
+     "gelesen": 6160,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEA": {
+     "knoten": 55,
+     "gelesen": 6160,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAE": {
+     "knoten": 55,
+     "gelesen": 6160,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAA": {
+     "knoten": 55,
+     "gelesen": 6160,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   }
+  },
+  "7": {
+   "vorgaben": 25,
+   "zellen": 56,
+   "leiter": {
+    "fest": {
+     "knoten": 3855,
+     "gelesen": 0,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer": {
+     "knoten": 1172,
+     "gelesen": 118058,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer+einer": {
+     "knoten": 56,
+     "gelesen": 6384,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "kleinste": {
+     "knoten": 56,
+     "gelesen": 6384,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   },
+   "rollen": {
+    "EEE": {
+     "knoten": 305,
+     "gelesen": 8314,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EEA": {
+     "knoten": 56,
+     "gelesen": 6384,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAE": {
+     "knoten": 300,
+     "gelesen": 33410,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAA": {
+     "knoten": 56,
+     "gelesen": 6384,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEE": {
+     "knoten": 56,
+     "gelesen": 6384,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEA": {
+     "knoten": 56,
+     "gelesen": 6384,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAE": {
+     "knoten": 56,
+     "gelesen": 6384,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAA": {
+     "knoten": 56,
+     "gelesen": 6384,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   }
+  },
+  "8": {
+   "vorgaben": 22,
+   "zellen": 59,
+   "leiter": {
+    "fest": {
+     "knoten": 100000,
+     "gelesen": 0,
+     "loesungen": 1,
+     "abbruch": true
+    },
+    "fest+leer": {
+     "knoten": 6335,
+     "gelesen": 641497,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer+einer": {
+     "knoten": 71,
+     "gelesen": 8178,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "kleinste": {
+     "knoten": 68,
+     "gelesen": 7931,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   },
+   "rollen": {
+    "EEE": {
+     "knoten": 172,
+     "gelesen": 4670,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EEA": {
+     "knoten": 63,
+     "gelesen": 7495,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAE": {
+     "knoten": 83,
+     "gelesen": 9974,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAA": {
+     "knoten": 63,
+     "gelesen": 7495,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEE": {
+     "knoten": 69,
+     "gelesen": 8048,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEA": {
+     "knoten": 68,
+     "gelesen": 7970,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAE": {
+     "knoten": 69,
+     "gelesen": 8012,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAA": {
+     "knoten": 68,
+     "gelesen": 7931,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   }
+  },
+  "9": {
+   "vorgaben": 23,
+   "zellen": 58,
+   "leiter": {
+    "fest": {
+     "knoten": 100000,
+     "gelesen": 0,
+     "loesungen": 0,
+     "abbruch": true
+    },
+    "fest+leer": {
+     "knoten": 29320,
+     "gelesen": 3078676,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer+einer": {
+     "knoten": 58,
+     "gelesen": 6844,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "kleinste": {
+     "knoten": 58,
+     "gelesen": 6844,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   },
+   "rollen": {
+    "EEE": {
+     "knoten": 1195,
+     "gelesen": 46475,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EEA": {
+     "knoten": 58,
+     "gelesen": 6844,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAE": {
+     "knoten": 1036,
+     "gelesen": 163578,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAA": {
+     "knoten": 58,
+     "gelesen": 6844,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEE": {
+     "knoten": 58,
+     "gelesen": 6844,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEA": {
+     "knoten": 58,
+     "gelesen": 6844,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAE": {
+     "knoten": 58,
+     "gelesen": 6844,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAA": {
+     "knoten": 58,
+     "gelesen": 6844,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   }
+  },
+  "10": {
+   "vorgaben": 25,
+   "zellen": 56,
+   "leiter": {
+    "fest": {
+     "knoten": 100000,
+     "gelesen": 0,
+     "loesungen": 1,
+     "abbruch": true
+    },
+    "fest+leer": {
+     "knoten": 7648,
+     "gelesen": 670359,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer+einer": {
+     "knoten": 117,
+     "gelesen": 13828,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "kleinste": {
+     "knoten": 100,
+     "gelesen": 11659,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   },
+   "rollen": {
+    "EEE": {
+     "knoten": 910,
+     "gelesen": 31859,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EEA": {
+     "knoten": 138,
+     "gelesen": 15817,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAE": {
+     "knoten": 391,
+     "gelesen": 53645,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAA": {
+     "knoten": 93,
+     "gelesen": 11076,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEE": {
+     "knoten": 117,
+     "gelesen": 14089,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEA": {
+     "knoten": 138,
+     "gelesen": 15817,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAE": {
+     "knoten": 85,
+     "gelesen": 10029,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAA": {
+     "knoten": 100,
+     "gelesen": 11659,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   }
+  },
+  "11": {
+   "vorgaben": 25,
+   "zellen": 56,
+   "leiter": {
+    "fest": {
+     "knoten": 33787,
+     "gelesen": 0,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer": {
+     "knoten": 4098,
+     "gelesen": 476804,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer+einer": {
+     "knoten": 122,
+     "gelesen": 12639,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "kleinste": {
+     "knoten": 88,
+     "gelesen": 9540,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   },
+   "rollen": {
+    "EEE": {
+     "knoten": 124,
+     "gelesen": 3711,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EEA": {
+     "knoten": 87,
+     "gelesen": 8614,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAE": {
+     "knoten": 124,
+     "gelesen": 14837,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAA": {
+     "knoten": 80,
+     "gelesen": 8414,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEE": {
+     "knoten": 103,
+     "gelesen": 10629,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEA": {
+     "knoten": 108,
+     "gelesen": 11279,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAE": {
+     "knoten": 94,
+     "gelesen": 10150,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAA": {
+     "knoten": 88,
+     "gelesen": 9540,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   }
+  },
+  "12": {
+   "vorgaben": 24,
+   "zellen": 57,
+   "leiter": {
+    "fest": {
+     "knoten": 27339,
+     "gelesen": 0,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer": {
+     "knoten": 7627,
+     "gelesen": 864118,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer+einer": {
+     "knoten": 57,
+     "gelesen": 6612,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "kleinste": {
+     "knoten": 57,
+     "gelesen": 6612,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   },
+   "rollen": {
+    "EEE": {
+     "knoten": 249,
+     "gelesen": 8518,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EEA": {
+     "knoten": 57,
+     "gelesen": 6612,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAE": {
+     "knoten": 240,
+     "gelesen": 33810,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAA": {
+     "knoten": 57,
+     "gelesen": 6612,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEE": {
+     "knoten": 57,
+     "gelesen": 6612,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEA": {
+     "knoten": 57,
+     "gelesen": 6612,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAE": {
+     "knoten": 57,
+     "gelesen": 6612,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAA": {
+     "knoten": 57,
+     "gelesen": 6612,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   }
+  },
+  "13": {
+   "vorgaben": 25,
+   "zellen": 56,
+   "leiter": {
+    "fest": {
+     "knoten": 9163,
+     "gelesen": 0,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer": {
+     "knoten": 1946,
+     "gelesen": 165671,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer+einer": {
+     "knoten": 67,
+     "gelesen": 7472,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "kleinste": {
+     "knoten": 67,
+     "gelesen": 7472,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   },
+   "rollen": {
+    "EEE": {
+     "knoten": 170,
+     "gelesen": 4901,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EEA": {
+     "knoten": 74,
+     "gelesen": 7998,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAE": {
+     "knoten": 133,
+     "gelesen": 14922,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAA": {
+     "knoten": 67,
+     "gelesen": 7472,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEE": {
+     "knoten": 68,
+     "gelesen": 7606,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEA": {
+     "knoten": 74,
+     "gelesen": 7998,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAE": {
+     "knoten": 67,
+     "gelesen": 7461,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAA": {
+     "knoten": 67,
+     "gelesen": 7472,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   }
+  },
+  "14": {
+   "vorgaben": 25,
+   "zellen": 56,
+   "leiter": {
+    "fest": {
+     "knoten": 20173,
+     "gelesen": 0,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer": {
+     "knoten": 1246,
+     "gelesen": 161717,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer+einer": {
+     "knoten": 131,
+     "gelesen": 18554,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "kleinste": {
+     "knoten": 206,
+     "gelesen": 26960,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   },
+   "rollen": {
+    "EEE": {
+     "knoten": 372,
+     "gelesen": 14468,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EEA": {
+     "knoten": 292,
+     "gelesen": 38601,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAE": {
+     "knoten": 265,
+     "gelesen": 40755,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAA": {
+     "knoten": 158,
+     "gelesen": 21451,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEE": {
+     "knoten": 228,
+     "gelesen": 30591,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEA": {
+     "knoten": 294,
+     "gelesen": 37266,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAE": {
+     "knoten": 196,
+     "gelesen": 25275,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAA": {
+     "knoten": 206,
+     "gelesen": 26960,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   }
+  },
+  "15": {
+   "vorgaben": 24,
+   "zellen": 57,
+   "leiter": {
+    "fest": {
+     "knoten": 100000,
+     "gelesen": 0,
+     "loesungen": 1,
+     "abbruch": true
+    },
+    "fest+leer": {
+     "knoten": 11621,
+     "gelesen": 1032659,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer+einer": {
+     "knoten": 58,
+     "gelesen": 6707,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "kleinste": {
+     "knoten": 58,
+     "gelesen": 6707,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   },
+   "rollen": {
+    "EEE": {
+     "knoten": 181,
+     "gelesen": 6595,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EEA": {
+     "knoten": 64,
+     "gelesen": 7478,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAE": {
+     "knoten": 97,
+     "gelesen": 11497,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAA": {
+     "knoten": 58,
+     "gelesen": 6707,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEE": {
+     "knoten": 63,
+     "gelesen": 7366,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEA": {
+     "knoten": 64,
+     "gelesen": 7478,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAE": {
+     "knoten": 58,
+     "gelesen": 6707,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAA": {
+     "knoten": 58,
+     "gelesen": 6707,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   }
+  },
+  "16": {
+   "vorgaben": 26,
+   "zellen": 55,
+   "leiter": {
+    "fest": {
+     "knoten": 100000,
+     "gelesen": 0,
+     "loesungen": 0,
+     "abbruch": true
+    },
+    "fest+leer": {
+     "knoten": 17165,
+     "gelesen": 1604411,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer+einer": {
+     "knoten": 55,
+     "gelesen": 6160,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "kleinste": {
+     "knoten": 55,
+     "gelesen": 6160,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   },
+   "rollen": {
+    "EEE": {
+     "knoten": 410,
+     "gelesen": 15208,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EEA": {
+     "knoten": 55,
+     "gelesen": 6160,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAE": {
+     "knoten": 384,
+     "gelesen": 57519,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAA": {
+     "knoten": 55,
+     "gelesen": 6160,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEE": {
+     "knoten": 55,
+     "gelesen": 6160,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEA": {
+     "knoten": 55,
+     "gelesen": 6160,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAE": {
+     "knoten": 55,
+     "gelesen": 6160,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAA": {
+     "knoten": 55,
+     "gelesen": 6160,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   }
+  },
+  "17": {
+   "vorgaben": 23,
+   "zellen": 58,
+   "leiter": {
+    "fest": {
+     "knoten": 100000,
+     "gelesen": 0,
+     "loesungen": 0,
+     "abbruch": true
+    },
+    "fest+leer": {
+     "knoten": 28739,
+     "gelesen": 3044373,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer+einer": {
+     "knoten": 402,
+     "gelesen": 50678,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "kleinste": {
+     "knoten": 269,
+     "gelesen": 33047,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   },
+   "rollen": {
+    "EEE": {
+     "knoten": 625,
+     "gelesen": 18776,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EEA": {
+     "knoten": 147,
+     "gelesen": 16338,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAE": {
+     "knoten": 347,
+     "gelesen": 45098,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAA": {
+     "knoten": 115,
+     "gelesen": 13483,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEE": {
+     "knoten": 301,
+     "gelesen": 36398,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEA": {
+     "knoten": 316,
+     "gelesen": 37286,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAE": {
+     "knoten": 259,
+     "gelesen": 32210,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAA": {
+     "knoten": 269,
+     "gelesen": 33047,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   }
+  },
+  "18": {
+   "vorgaben": 23,
+   "zellen": 58,
+   "leiter": {
+    "fest": {
+     "knoten": 32476,
+     "gelesen": 0,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer": {
+     "knoten": 822,
+     "gelesen": 95967,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer+einer": {
+     "knoten": 58,
+     "gelesen": 6844,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "kleinste": {
+     "knoten": 58,
+     "gelesen": 6844,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   },
+   "rollen": {
+    "EEE": {
+     "knoten": 212,
+     "gelesen": 7228,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EEA": {
+     "knoten": 58,
+     "gelesen": 6844,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAE": {
+     "knoten": 185,
+     "gelesen": 25448,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAA": {
+     "knoten": 58,
+     "gelesen": 6844,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEE": {
+     "knoten": 58,
+     "gelesen": 6844,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEA": {
+     "knoten": 58,
+     "gelesen": 6844,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAE": {
+     "knoten": 58,
+     "gelesen": 6844,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAA": {
+     "knoten": 58,
+     "gelesen": 6844,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   }
+  },
+  "19": {
+   "vorgaben": 24,
+   "zellen": 57,
+   "leiter": {
+    "fest": {
+     "knoten": 100000,
+     "gelesen": 0,
+     "loesungen": 1,
+     "abbruch": true
+    },
+    "fest+leer": {
+     "knoten": 16052,
+     "gelesen": 1696571,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer+einer": {
+     "knoten": 91,
+     "gelesen": 11548,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "kleinste": {
+     "knoten": 144,
+     "gelesen": 17957,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   },
+   "rollen": {
+    "EEE": {
+     "knoten": 631,
+     "gelesen": 20901,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EEA": {
+     "knoten": 89,
+     "gelesen": 11250,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAE": {
+     "knoten": 214,
+     "gelesen": 26431,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAA": {
+     "knoten": 58,
+     "gelesen": 6714,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEE": {
+     "knoten": 127,
+     "gelesen": 16629,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEA": {
+     "knoten": 180,
+     "gelesen": 20933,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAE": {
+     "knoten": 120,
+     "gelesen": 15746,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAA": {
+     "knoten": 144,
+     "gelesen": 17957,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   }
+  },
+  "20": {
+   "vorgaben": 25,
+   "zellen": 56,
+   "leiter": {
+    "fest": {
+     "knoten": 100000,
+     "gelesen": 0,
+     "loesungen": 0,
+     "abbruch": true
+    },
+    "fest+leer": {
+     "knoten": 9514,
+     "gelesen": 957238,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer+einer": {
+     "knoten": 56,
+     "gelesen": 6384,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "kleinste": {
+     "knoten": 56,
+     "gelesen": 6384,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   },
+   "rollen": {
+    "EEE": {
+     "knoten": 687,
+     "gelesen": 21675,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EEA": {
+     "knoten": 56,
+     "gelesen": 6384,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAE": {
+     "knoten": 488,
+     "gelesen": 65364,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAA": {
+     "knoten": 56,
+     "gelesen": 6384,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEE": {
+     "knoten": 56,
+     "gelesen": 6384,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEA": {
+     "knoten": 56,
+     "gelesen": 6384,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAE": {
+     "knoten": 56,
+     "gelesen": 6384,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAA": {
+     "knoten": 56,
+     "gelesen": 6384,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   }
+  },
+  "21": {
+   "vorgaben": 26,
+   "zellen": 55,
+   "leiter": {
+    "fest": {
+     "knoten": 8432,
+     "gelesen": 0,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer": {
+     "knoten": 891,
+     "gelesen": 82169,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer+einer": {
+     "knoten": 55,
+     "gelesen": 6160,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "kleinste": {
+     "knoten": 55,
+     "gelesen": 6160,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   },
+   "rollen": {
+    "EEE": {
+     "knoten": 482,
+     "gelesen": 14477,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EEA": {
+     "knoten": 55,
+     "gelesen": 6160,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAE": {
+     "knoten": 363,
+     "gelesen": 43680,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAA": {
+     "knoten": 55,
+     "gelesen": 6160,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEE": {
+     "knoten": 55,
+     "gelesen": 6160,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEA": {
+     "knoten": 55,
+     "gelesen": 6160,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAE": {
+     "knoten": 55,
+     "gelesen": 6160,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAA": {
+     "knoten": 55,
+     "gelesen": 6160,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   }
+  },
+  "22": {
+   "vorgaben": 23,
+   "zellen": 58,
+   "leiter": {
+    "fest": {
+     "knoten": 91712,
+     "gelesen": 0,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer": {
+     "knoten": 23140,
+     "gelesen": 2458969,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer+einer": {
+     "knoten": 89,
+     "gelesen": 10295,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "kleinste": {
+     "knoten": 131,
+     "gelesen": 12771,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   },
+   "rollen": {
+    "EEE": {
+     "knoten": 1546,
+     "gelesen": 50733,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EEA": {
+     "knoten": 94,
+     "gelesen": 10314,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAE": {
+     "knoten": 723,
+     "gelesen": 93213,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAA": {
+     "knoten": 93,
+     "gelesen": 10150,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEE": {
+     "knoten": 116,
+     "gelesen": 12179,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEA": {
+     "knoten": 137,
+     "gelesen": 13641,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAE": {
+     "knoten": 114,
+     "gelesen": 11805,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAA": {
+     "knoten": 131,
+     "gelesen": 12771,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   }
+  },
+  "23": {
+   "vorgaben": 25,
+   "zellen": 56,
+   "leiter": {
+    "fest": {
+     "knoten": 9518,
+     "gelesen": 0,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer": {
+     "knoten": 1208,
+     "gelesen": 105409,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer+einer": {
+     "knoten": 89,
+     "gelesen": 8514,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "kleinste": {
+     "knoten": 89,
+     "gelesen": 8514,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   },
+   "rollen": {
+    "EEE": {
+     "knoten": 877,
+     "gelesen": 23573,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EEA": {
+     "knoten": 69,
+     "gelesen": 7369,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAE": {
+     "knoten": 202,
+     "gelesen": 23817,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAA": {
+     "knoten": 69,
+     "gelesen": 7327,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEE": {
+     "knoten": 89,
+     "gelesen": 8570,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEA": {
+     "knoten": 89,
+     "gelesen": 8574,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAE": {
+     "knoten": 89,
+     "gelesen": 8570,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAA": {
+     "knoten": 89,
+     "gelesen": 8514,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   }
+  },
+  "24": {
+   "vorgaben": 23,
+   "zellen": 58,
+   "leiter": {
+    "fest": {
+     "knoten": 94520,
+     "gelesen": 0,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer": {
+     "knoten": 8221,
+     "gelesen": 924887,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer+einer": {
+     "knoten": 74,
+     "gelesen": 9266,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "kleinste": {
+     "knoten": 59,
+     "gelesen": 6897,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   },
+   "rollen": {
+    "EEE": {
+     "knoten": 295,
+     "gelesen": 8805,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EEA": {
+     "knoten": 93,
+     "gelesen": 11937,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAE": {
+     "knoten": 200,
+     "gelesen": 21370,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAA": {
+     "knoten": 60,
+     "gelesen": 7028,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEE": {
+     "knoten": 67,
+     "gelesen": 8335,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEA": {
+     "knoten": 68,
+     "gelesen": 8476,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAE": {
+     "knoten": 59,
+     "gelesen": 6897,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAA": {
+     "knoten": 59,
+     "gelesen": 6897,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   }
+  },
+  "25": {
+   "vorgaben": 27,
+   "zellen": 54,
+   "leiter": {
+    "fest": {
+     "knoten": 26970,
+     "gelesen": 0,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer": {
+     "knoten": 8809,
+     "gelesen": 998084,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer+einer": {
+     "knoten": 54,
+     "gelesen": 5940,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "kleinste": {
+     "knoten": 54,
+     "gelesen": 5940,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   },
+   "rollen": {
+    "EEE": {
+     "knoten": 899,
+     "gelesen": 29870,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EEA": {
+     "knoten": 54,
+     "gelesen": 5940,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAE": {
+     "knoten": 829,
+     "gelesen": 116436,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAA": {
+     "knoten": 54,
+     "gelesen": 5940,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEE": {
+     "knoten": 54,
+     "gelesen": 5940,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEA": {
+     "knoten": 54,
+     "gelesen": 5940,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAE": {
+     "knoten": 54,
+     "gelesen": 5940,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAA": {
+     "knoten": 54,
+     "gelesen": 5940,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   }
+  },
+  "26": {
+   "vorgaben": 22,
+   "zellen": 59,
+   "leiter": {
+    "fest": {
+     "knoten": 100000,
+     "gelesen": 0,
+     "loesungen": 0,
+     "abbruch": true
+    },
+    "fest+leer": {
+     "knoten": 11661,
+     "gelesen": 1148807,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer+einer": {
+     "knoten": 96,
+     "gelesen": 10908,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "kleinste": {
+     "knoten": 80,
+     "gelesen": 8802,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   },
+   "rollen": {
+    "EEE": {
+     "knoten": 160,
+     "gelesen": 4711,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EEA": {
+     "knoten": 124,
+     "gelesen": 12475,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAE": {
+     "knoten": 117,
+     "gelesen": 14483,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAA": {
+     "knoten": 93,
+     "gelesen": 10453,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEE": {
+     "knoten": 81,
+     "gelesen": 9228,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEA": {
+     "knoten": 84,
+     "gelesen": 9400,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAE": {
+     "knoten": 74,
+     "gelesen": 8556,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAA": {
+     "knoten": 80,
+     "gelesen": 8802,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   }
+  },
+  "27": {
+   "vorgaben": 24,
+   "zellen": 57,
+   "leiter": {
+    "fest": {
+     "knoten": 100000,
+     "gelesen": 0,
+     "loesungen": 0,
+     "abbruch": true
+    },
+    "fest+leer": {
+     "knoten": 27882,
+     "gelesen": 2645813,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer+einer": {
+     "knoten": 138,
+     "gelesen": 18399,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "kleinste": {
+     "knoten": 115,
+     "gelesen": 14780,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   },
+   "rollen": {
+    "EEE": {
+     "knoten": 565,
+     "gelesen": 20070,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EEA": {
+     "knoten": 109,
+     "gelesen": 14050,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAE": {
+     "knoten": 338,
+     "gelesen": 50304,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAA": {
+     "knoten": 107,
+     "gelesen": 13714,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEE": {
+     "knoten": 112,
+     "gelesen": 14609,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEA": {
+     "knoten": 140,
+     "gelesen": 17368,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAE": {
+     "knoten": 112,
+     "gelesen": 14508,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAA": {
+     "knoten": 115,
+     "gelesen": 14780,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   }
+  },
+  "28": {
+   "vorgaben": 24,
+   "zellen": 57,
+   "leiter": {
+    "fest": {
+     "knoten": 65517,
+     "gelesen": 0,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer": {
+     "knoten": 4348,
+     "gelesen": 471559,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer+einer": {
+     "knoten": 187,
+     "gelesen": 27801,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "kleinste": {
+     "knoten": 85,
+     "gelesen": 11613,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   },
+   "rollen": {
+    "EEE": {
+     "knoten": 372,
+     "gelesen": 12820,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EEA": {
+     "knoten": 159,
+     "gelesen": 22891,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAE": {
+     "knoten": 244,
+     "gelesen": 33274,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAA": {
+     "knoten": 87,
+     "gelesen": 12068,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEE": {
+     "knoten": 107,
+     "gelesen": 15612,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEA": {
+     "knoten": 120,
+     "gelesen": 17430,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAE": {
+     "knoten": 92,
+     "gelesen": 12920,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAA": {
+     "knoten": 85,
+     "gelesen": 11613,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   }
+  },
+  "29": {
+   "vorgaben": 25,
+   "zellen": 56,
+   "leiter": {
+    "fest": {
+     "knoten": 5441,
+     "gelesen": 0,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer": {
+     "knoten": 1145,
+     "gelesen": 120322,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer+einer": {
+     "knoten": 56,
+     "gelesen": 6384,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "kleinste": {
+     "knoten": 56,
+     "gelesen": 6384,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   },
+   "rollen": {
+    "EEE": {
+     "knoten": 136,
+     "gelesen": 3733,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EEA": {
+     "knoten": 56,
+     "gelesen": 6384,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAE": {
+     "knoten": 136,
+     "gelesen": 15067,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAA": {
+     "knoten": 56,
+     "gelesen": 6384,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEE": {
+     "knoten": 56,
+     "gelesen": 6384,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEA": {
+     "knoten": 56,
+     "gelesen": 6384,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAE": {
+     "knoten": 56,
+     "gelesen": 6384,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAA": {
+     "knoten": 56,
+     "gelesen": 6384,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   }
+  },
+  "30": {
+   "vorgaben": 24,
+   "zellen": 57,
+   "leiter": {
+    "fest": {
+     "knoten": 31874,
+     "gelesen": 0,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer": {
+     "knoten": 288,
+     "gelesen": 28841,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer+einer": {
+     "knoten": 57,
+     "gelesen": 6612,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "kleinste": {
+     "knoten": 57,
+     "gelesen": 6612,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   },
+   "rollen": {
+    "EEE": {
+     "knoten": 57,
+     "gelesen": 1653,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EEA": {
+     "knoten": 57,
+     "gelesen": 6612,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAE": {
+     "knoten": 57,
+     "gelesen": 6612,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAA": {
+     "knoten": 57,
+     "gelesen": 6612,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEE": {
+     "knoten": 57,
+     "gelesen": 6612,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEA": {
+     "knoten": 57,
+     "gelesen": 6612,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAE": {
+     "knoten": 57,
+     "gelesen": 6612,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAA": {
+     "knoten": 57,
+     "gelesen": 6612,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   }
+  },
+  "31": {
+   "vorgaben": 24,
+   "zellen": 57,
+   "leiter": {
+    "fest": {
+     "knoten": 100000,
+     "gelesen": 0,
+     "loesungen": 1,
+     "abbruch": true
+    },
+    "fest+leer": {
+     "knoten": 8983,
+     "gelesen": 758612,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer+einer": {
+     "knoten": 156,
+     "gelesen": 19362,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "kleinste": {
+     "knoten": 146,
+     "gelesen": 17778,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   },
+   "rollen": {
+    "EEE": {
+     "knoten": 1427,
+     "gelesen": 40180,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EEA": {
+     "knoten": 194,
+     "gelesen": 21454,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAE": {
+     "knoten": 1232,
+     "gelesen": 146436,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAA": {
+     "knoten": 133,
+     "gelesen": 15696,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEE": {
+     "knoten": 157,
+     "gelesen": 19480,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEA": {
+     "knoten": 192,
+     "gelesen": 21332,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAE": {
+     "knoten": 151,
+     "gelesen": 18493,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAA": {
+     "knoten": 146,
+     "gelesen": 17778,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   }
+  },
+  "32": {
+   "vorgaben": 25,
+   "zellen": 56,
+   "leiter": {
+    "fest": {
+     "knoten": 100000,
+     "gelesen": 0,
+     "loesungen": 1,
+     "abbruch": true
+    },
+    "fest+leer": {
+     "knoten": 19936,
+     "gelesen": 1795708,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer+einer": {
+     "knoten": 90,
+     "gelesen": 10054,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "kleinste": {
+     "knoten": 80,
+     "gelesen": 9124,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   },
+   "rollen": {
+    "EEE": {
+     "knoten": 294,
+     "gelesen": 10404,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EEA": {
+     "knoten": 114,
+     "gelesen": 11462,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAE": {
+     "knoten": 221,
+     "gelesen": 31063,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAA": {
+     "knoten": 89,
+     "gelesen": 9869,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEE": {
+     "knoten": 89,
+     "gelesen": 9989,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEA": {
+     "knoten": 97,
+     "gelesen": 10644,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAE": {
+     "knoten": 87,
+     "gelesen": 9692,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAA": {
+     "knoten": 80,
+     "gelesen": 9124,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   }
+  },
+  "33": {
+   "vorgaben": 23,
+   "zellen": 58,
+   "leiter": {
+    "fest": {
+     "knoten": 100000,
+     "gelesen": 0,
+     "loesungen": 0,
+     "abbruch": true
+    },
+    "fest+leer": {
+     "knoten": 34157,
+     "gelesen": 4101363,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer+einer": {
+     "knoten": 119,
+     "gelesen": 13479,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "kleinste": {
+     "knoten": 128,
+     "gelesen": 14127,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   },
+   "rollen": {
+    "EEE": {
+     "knoten": 146,
+     "gelesen": 3873,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EEA": {
+     "knoten": 82,
+     "gelesen": 9290,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAE": {
+     "knoten": 146,
+     "gelesen": 15970,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAA": {
+     "knoten": 76,
+     "gelesen": 8821,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEE": {
+     "knoten": 131,
+     "gelesen": 14920,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEA": {
+     "knoten": 180,
+     "gelesen": 18550,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAE": {
+     "knoten": 121,
+     "gelesen": 13787,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAA": {
+     "knoten": 128,
+     "gelesen": 14127,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   }
+  },
+  "34": {
+   "vorgaben": 23,
+   "zellen": 58,
+   "leiter": {
+    "fest": {
+     "knoten": 95210,
+     "gelesen": 0,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer": {
+     "knoten": 3926,
+     "gelesen": 362694,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer+einer": {
+     "knoten": 80,
+     "gelesen": 8991,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "kleinste": {
+     "knoten": 65,
+     "gelesen": 7684,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   },
+   "rollen": {
+    "EEE": {
+     "knoten": 84,
+     "gelesen": 2452,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EEA": {
+     "knoten": 76,
+     "gelesen": 8855,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAE": {
+     "knoten": 84,
+     "gelesen": 9886,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAA": {
+     "knoten": 76,
+     "gelesen": 8814,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEE": {
+     "knoten": 60,
+     "gelesen": 7096,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEA": {
+     "knoten": 65,
+     "gelesen": 7684,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAE": {
+     "knoten": 60,
+     "gelesen": 7096,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAA": {
+     "knoten": 65,
+     "gelesen": 7684,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   }
+  },
+  "35": {
+   "vorgaben": 22,
+   "zellen": 59,
+   "leiter": {
+    "fest": {
+     "knoten": 100000,
+     "gelesen": 0,
+     "loesungen": 1,
+     "abbruch": true
+    },
+    "fest+leer": {
+     "knoten": 33582,
+     "gelesen": 3147641,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer+einer": {
+     "knoten": 108,
+     "gelesen": 11087,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "kleinste": {
+     "knoten": 76,
+     "gelesen": 8604,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   },
+   "rollen": {
+    "EEE": {
+     "knoten": 1816,
+     "gelesen": 59524,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EEA": {
+     "knoten": 108,
+     "gelesen": 10909,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAE": {
+     "knoten": 1607,
+     "gelesen": 218192,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAA": {
+     "knoten": 104,
+     "gelesen": 10712,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEE": {
+     "knoten": 76,
+     "gelesen": 8642,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEA": {
+     "knoten": 79,
+     "gelesen": 8798,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAE": {
+     "knoten": 76,
+     "gelesen": 8642,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAA": {
+     "knoten": 76,
+     "gelesen": 8604,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   }
+  },
+  "36": {
+   "vorgaben": 26,
+   "zellen": 55,
+   "leiter": {
+    "fest": {
+     "knoten": 18407,
+     "gelesen": 0,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer": {
+     "knoten": 2246,
+     "gelesen": 196796,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer+einer": {
+     "knoten": 96,
+     "gelesen": 12428,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "kleinste": {
+     "knoten": 101,
+     "gelesen": 12938,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   },
+   "rollen": {
+    "EEE": {
+     "knoten": 391,
+     "gelesen": 11208,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EEA": {
+     "knoten": 86,
+     "gelesen": 10241,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAE": {
+     "knoten": 245,
+     "gelesen": 28860,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAA": {
+     "knoten": 69,
+     "gelesen": 8391,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEE": {
+     "knoten": 121,
+     "gelesen": 16348,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEA": {
+     "knoten": 136,
+     "gelesen": 18199,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAE": {
+     "knoten": 110,
+     "gelesen": 13914,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAA": {
+     "knoten": 101,
+     "gelesen": 12938,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   }
+  },
+  "37": {
+   "vorgaben": 24,
+   "zellen": 57,
+   "leiter": {
+    "fest": {
+     "knoten": 28334,
+     "gelesen": 0,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer": {
+     "knoten": 4730,
+     "gelesen": 487669,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer+einer": {
+     "knoten": 110,
+     "gelesen": 12525,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "kleinste": {
+     "knoten": 96,
+     "gelesen": 11432,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   },
+   "rollen": {
+    "EEE": {
+     "knoten": 970,
+     "gelesen": 33323,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EEA": {
+     "knoten": 117,
+     "gelesen": 12871,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAE": {
+     "knoten": 801,
+     "gelesen": 118816,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAA": {
+     "knoten": 95,
+     "gelesen": 11361,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEE": {
+     "knoten": 113,
+     "gelesen": 12770,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEA": {
+     "knoten": 104,
+     "gelesen": 12188,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAE": {
+     "knoten": 113,
+     "gelesen": 12725,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAA": {
+     "knoten": 96,
+     "gelesen": 11432,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   }
+  },
+  "38": {
+   "vorgaben": 25,
+   "zellen": 56,
+   "leiter": {
+    "fest": {
+     "knoten": 54612,
+     "gelesen": 0,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer": {
+     "knoten": 3070,
+     "gelesen": 326130,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer+einer": {
+     "knoten": 205,
+     "gelesen": 25087,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "kleinste": {
+     "knoten": 72,
+     "gelesen": 8502,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   },
+   "rollen": {
+    "EEE": {
+     "knoten": 302,
+     "gelesen": 9966,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EEA": {
+     "knoten": 73,
+     "gelesen": 8614,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAE": {
+     "knoten": 236,
+     "gelesen": 31021,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAA": {
+     "knoten": 73,
+     "gelesen": 8614,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEE": {
+     "knoten": 72,
+     "gelesen": 8524,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEA": {
+     "knoten": 72,
+     "gelesen": 8526,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAE": {
+     "knoten": 72,
+     "gelesen": 8524,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAA": {
+     "knoten": 72,
+     "gelesen": 8502,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   }
+  },
+  "39": {
+   "vorgaben": 25,
+   "zellen": 56,
+   "leiter": {
+    "fest": {
+     "knoten": 100000,
+     "gelesen": 0,
+     "loesungen": 1,
+     "abbruch": true
+    },
+    "fest+leer": {
+     "knoten": 8263,
+     "gelesen": 808785,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer+einer": {
+     "knoten": 78,
+     "gelesen": 8011,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "kleinste": {
+     "knoten": 78,
+     "gelesen": 8011,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   },
+   "rollen": {
+    "EEE": {
+     "knoten": 783,
+     "gelesen": 27145,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EEA": {
+     "knoten": 68,
+     "gelesen": 7507,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAE": {
+     "knoten": 337,
+     "gelesen": 46860,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAA": {
+     "knoten": 61,
+     "gelesen": 6826,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEE": {
+     "knoten": 74,
+     "gelesen": 7859,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEA": {
+     "knoten": 78,
+     "gelesen": 8011,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAE": {
+     "knoten": 74,
+     "gelesen": 7859,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAA": {
+     "knoten": 78,
+     "gelesen": 8011,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   }
+  },
+  "40": {
+   "vorgaben": 26,
+   "zellen": 55,
+   "leiter": {
+    "fest": {
+     "knoten": 100000,
+     "gelesen": 0,
+     "loesungen": 0,
+     "abbruch": true
+    },
+    "fest+leer": {
+     "knoten": 21329,
+     "gelesen": 2041892,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "fest+leer+einer": {
+     "knoten": 64,
+     "gelesen": 6936,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "kleinste": {
+     "knoten": 64,
+     "gelesen": 6936,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   },
+   "rollen": {
+    "EEE": {
+     "knoten": 1029,
+     "gelesen": 37229,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EEA": {
+     "knoten": 64,
+     "gelesen": 6936,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAE": {
+     "knoten": 908,
+     "gelesen": 133626,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "EAA": {
+     "knoten": 64,
+     "gelesen": 6936,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEE": {
+     "knoten": 63,
+     "gelesen": 6863,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AEA": {
+     "knoten": 64,
+     "gelesen": 6936,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAE": {
+     "knoten": 62,
+     "gelesen": 6729,
+     "loesungen": 1,
+     "abbruch": false
+    },
+    "AAA": {
+     "knoten": 64,
+     "gelesen": 6936,
+     "loesungen": 1,
+     "abbruch": false
+    }
+   }
+  }
+ }
+}
